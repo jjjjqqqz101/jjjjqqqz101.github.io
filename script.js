@@ -259,16 +259,21 @@ const translationEntries = [
   {
     selector: ".video-caption",
     index: 1,
-    zh: '<p><strong>松灵 PIPER 机械臂上的统一 Pi0.5 LoRA 演示</strong></p><ul class="icon-list"><li data-icon="🤖">该演示展示了同一个 Pi0.5 策略在松灵 PIPER 机械臂上经过真实机器人 LoRA 微调后的表现。</li><li data-icon="🧩">三个任务均由同一个 checkpoint 完成，强调跨任务一致性，而不是为每个任务切换专用模型。</li><li data-icon="🌊">我们同时对模型输出和机械臂执行进行了平滑处理，因为真实机器人不仅要追求任务成功率，也要关注动作的流畅性和稳定性。</li><li data-icon="🏠">我们的长期目标是让机器人走出实验室，在真实人类生活环境中自然、稳定地完成操作。</li></ul>',
+    zh: '<p><strong>基于 FingerEye 的拆信封演示</strong></p><ul class="icon-list"><li data-icon="✉️">该演示将我们基于 <strong>FingerEye</strong> 的真实机器人操作工作扩展到拆信封任务。</li><li data-icon="👁️">机器人需要结合近距离感知与手指级接触控制，对柔性信封进行抓取、稳定和打开。</li><li data-icon="🧠">相比刚体物体操作，该任务更强调精细灵巧性、柔性物体交互，以及小接触变化下的稳定执行。</li><li data-icon="🧪">我们将该任务作为 FingerEye 项目的真实场景压力测试，推动策略面向更实用的日常操作技能。</li></ul>',
   },
   {
     selector: ".video-caption",
     index: 2,
-    zh: '<p><strong>Qwen + Flow-Matching VLA 泛化演示</strong></p><ul class="icon-list"><li data-icon="🧠">该演示探索了将 <strong>Qwen</strong> 视觉语言骨干与 <strong>Flow Matching 动作头</strong> 结合的 VLA 策略，用于连接高层语义理解与连续机器人控制。</li><li data-icon="🧪">我们首先在 LIBERO 中验证了整体框架的可行性，四个套件成功率均超过 <strong>90%</strong>，其中 Spatial 套件达到 <strong>97.6%</strong>。</li><li data-icon="🤝">我们进一步在真实 ALOHA 硬件上进行评估，并与原生 JAX 格式的 Pi0.5 模型进行了大量真实机器人对比实验。</li><li data-icon="🌈">在同类别但颜色未见过的物体、机器人相机视野中出现未见过干扰物以及不同背景条件下，Qwen + Flow Matching VLA 展现出更强的跨物体与跨背景泛化能力。</li><li data-icon="🚀">这些结果表明，更强的语义 grounding 与生成式动作建模，有助于推动 VLA 从仿真基准走向鲁棒真实操作。</li></ul>',
+    zh: '<p><strong>松灵 PIPER 机械臂上的统一 Pi0.5 LoRA 演示</strong></p><ul class="icon-list"><li data-icon="🤖">该演示展示了同一个 Pi0.5 策略在松灵 PIPER 机械臂上经过真实机器人 LoRA 微调后的表现。</li><li data-icon="🧩">三个任务均由同一个 checkpoint 完成，强调跨任务一致性，而不是为每个任务切换专用模型。</li><li data-icon="🌊">我们同时对模型输出和机械臂执行进行了平滑处理，因为真实机器人不仅要追求任务成功率，也要关注动作的流畅性和稳定性。</li><li data-icon="🏠">我们的长期目标是让机器人走出实验室，在真实人类生活环境中自然、稳定地完成操作。</li></ul>',
   },
   {
     selector: ".video-caption",
     index: 3,
+    zh: '<p><strong>Qwen + Flow-Matching VLA 泛化演示</strong></p><ul class="icon-list"><li data-icon="🧠">该演示探索了将 <strong>Qwen</strong> 视觉语言骨干与 <strong>Flow Matching 动作头</strong> 结合的 VLA 策略，用于连接高层语义理解与连续机器人控制。</li><li data-icon="🧪">我们首先在 LIBERO 中验证了整体框架的可行性，四个套件成功率均超过 <strong>90%</strong>，其中 Spatial 套件达到 <strong>97.6%</strong>。</li><li data-icon="🤝">我们进一步在真实 ALOHA 硬件上进行评估，并与原生 JAX 格式的 Pi0.5 模型进行了大量真实机器人对比实验。</li><li data-icon="🌈">在同类别但颜色未见过的物体、机器人相机视野中出现未见过干扰物以及不同背景条件下，Qwen + Flow Matching VLA 展现出更强的跨物体与跨背景泛化能力。</li><li data-icon="🚀">这些结果表明，更强的语义 grounding 与生成式动作建模，有助于推动 VLA 从仿真基准走向鲁棒真实操作。</li></ul>',
+  },
+  {
+    selector: ".video-caption",
+    index: 4,
     zh: '<p><strong>SARF：防御物理注意力劫持的鲁棒微调</strong></p><ul class="icon-list"><li data-icon="📄">该演示展示了我们 IROS 2026 工作 <strong>Structure-Aware Robust Fine-Tuning</strong>，用于防御 VLA 机器人中的物理注意力劫持。</li><li data-icon="🎯">我们识别了一种机制层面的脆弱性：可打印对抗补丁会将策略关键的 action-to-vision 注意力从任务相关区域转移到补丁上。</li><li data-icon="🧩">为压力测试该失效模式，AGSD 在真实变换下同时将动作条件注意力集中到补丁，并破坏视觉-语言语义对齐。</li><li data-icon="🛡️">SARF 仅微调视觉编码器，结合特征锚定、策略关键注意力校正和语言引导的几何一致性，在部署时不增加推理开销。</li><li data-icon="📊">在 LIBERO adaptive AGSD 下，SARF 将 OpenVLA 失败率从 <strong>100.0%</strong> 降至 Spatial/Object/Goal/Long 上的 <strong>17.0 / 14.2 / 26.5 / 56.8%</strong>，平均失败率为 <strong>28.6%</strong>，绝对下降 <strong>71.4</strong> 个百分点。</li><li data-icon="🤖">在真实 PiPER 平台上，AGSD 将平均成功率从 Clean 的 <strong>72.0%</strong> 降至 <strong>9.7%</strong>；SARF 将其恢复到 <strong>61.7%</strong>，pick-and-place、open-drawer 和 stack 的任务成功率分别为 <strong>74.0 / 63.0 / 58.0%</strong>。</li></ul>',
   },
   { selector: "#contact + h1 + ul > li", index: 0, zh: "邮箱：2410815010@mails.szu.edu.cn" },

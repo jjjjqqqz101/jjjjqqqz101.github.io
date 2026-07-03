@@ -17,7 +17,7 @@
     <meta name="theme-color" content="#ffffff" />
     <title>Zhang Jinquan(张锦权) - Homepage</title>
     <link rel="canonical" href="https://jjjjqqqz101.github.io/" />
-    <link rel="stylesheet" href="styles.css?v=20260624-patent-counter" />
+    <link rel="stylesheet" href="styles.css?v=20260703-envelope-demo" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -483,6 +483,37 @@
 
                   <div class="video-showcase" data-carousel-slide>
                     <div class="video-frame">
+                      <video controls playsinline preload="metadata" poster="assets/io-demo5-poster.png">
+                        <source src="assets/io-demo5.mp4" type="video/mp4" />
+                        Your browser does not support the video tag.
+                      </video>
+                    </div>
+                    <div class="video-caption">
+                      <p><strong>FingerEye-Based Envelope Opening Demo</strong></p>
+                      <ul class="icon-list">
+                        <li data-icon="✉️">
+                          This demo extends our <strong>FingerEye</strong>-based real-robot
+                          manipulation work to an envelope-opening task.
+                        </li>
+                        <li data-icon="👁️">
+                          The robot must coordinate close-range perception and finger-level contact
+                          control to grasp, stabilize, and open a flexible envelope.
+                        </li>
+                        <li data-icon="🧠">
+                          Compared with rigid-object manipulation, this task stresses fine-grained
+                          dexterity, deformable-object interaction, and robust execution under small
+                          contact changes.
+                        </li>
+                        <li data-icon="🧪">
+                          We use this task as a practical real-world stress test for the FingerEye
+                          project, pushing the policy toward useful everyday manipulation skills.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="video-showcase" data-carousel-slide>
+                    <div class="video-frame">
                       <video controls playsinline preload="metadata" poster="assets/io-demo2-poster.png">
                         <source src="assets/io-demo2.mp4?v=20260619-noaudio" type="video/mp4" />
                         Your browser does not support the video tag.
@@ -608,7 +639,7 @@
                 ›
               </button>
               <div class="demo-carousel__counter" aria-live="polite" data-carousel-counter>
-                1 / 4
+                1 / 5
               </div>
             </div>
 
@@ -628,6 +659,6 @@
       <span>© <span id="year"></span> Zhang Jinquan(张锦权)</span>
     </footer>
 
-    <script src="script.js?v=20260624-patent-counter"></script>
+    <script src="script.js?v=20260703-envelope-demo"></script>
   </body>
 </html>
