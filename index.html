@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://jjjjqqqz101.github.io/">
   <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261216b">
+  <link rel="stylesheet" href="styles.css?v=20261216c">
   <script src="script.js?v=20261216b" defer></script>
   <script type="application/ld+json">
     {
@@ -47,7 +47,7 @@
       <div class="topic"><span class="arm" aria-hidden="true"></span>Robot Learning <i></i> Embodied AI</div>
       <h1><span>Jinquan Zhang</span> <span lang="zh-CN">张锦权</span></h1>
       <p class="role" data-zh="深圳大学 · 人工智能硕士研究生">M.S. student in Artificial Intelligence · Shenzhen University</p>
-      <p class="bio" data-zh="货架上多了一件商品，或相机换了一个角度，机器人还能抓对目标吗？我在真实机械臂上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still pick the right item when a shelf gets crowded or a camera moves? I study how post-training and fine-tuning help vision-language-action policies adapt to these changes on real robots.</p>
+      <p class="bio" data-zh="货架上多了一件未见过商品，相机换了一个角度，传送履带上出现了堆积，机器人还能完成任务吗？我在真实机器人上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still complete its task when an unfamiliar product appears on a shelf, the camera angle changes, or items pile up on a conveyor belt? I study these scenarios on real robots to explore how post-training and fine-tuning can keep vision-language-action (VLA) models reliable as their surroundings change.</p>
       <div class="contacts" id="contact">
         <a href="mailto:2410815010@mails.szu.edu.cn"><svg class="icon"><use href="#email"/></svg>2410815010@mails.szu.edu.cn</a>
         <a href="https://github.com/jjjjqqqz101"><svg class="icon"><use href="#git"/></svg>GitHub<svg class="icon tiny"><use href="#out"/></svg></a>
@@ -131,15 +131,22 @@
           </div>
         </div>
       </article>
-      <article class="entry compact" id="transfer" data-paper="first">
-        <div class="record">
-          <div class="venue">IEEE RA-L</div>
-          <span data-zh="第一作者">First author</span>
-        </div>
+      <article class="entry" id="transfer" data-paper="first">
+        <a class="figure" href="assets/ral-sn-trv.png">
+          <img src="assets/ral-sn-trv.png" width="3045" height="1257" loading="lazy" alt="SN-TRV transfers robustness from Spatial and Object to Goal and Long by combining defense vectors and restoring their scale" data-alt="SN-TRV 方法图：聚合源任务的防御向量并恢复范数，将鲁棒性从 Spatial 和 Object 迁移到 Goal 和 Long">
+        </a>
         <div>
+          <div class="paper-meta">
+            <div class="venue">IEEE RA-L</div>
+            <span data-zh="第一作者">First author</span>
+            <span data-zh="硕士论文第 5 章">Thesis chapter 5</span>
+          </div>
           <h3>Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies</h3>
           <p class="authors"><strong>Jinquan Zhang</strong>, R. Yang, D. Yin, et al.</p>
-          <p class="reference">IEEE Robotics and Automation Letters <span data-zh="· 硕士论文第 5 章">· Thesis chapter 5</span></p>
+          <p class="reference">IEEE Robotics and Automation Letters</p>
+          <div class="links">
+            <a href="assets/ral-sn-trv.png" target="_blank" rel="noopener"><svg class="icon"><use href="#expand"/></svg><span data-zh="查看高清原图">Full-resolution figure</span></a>
+          </div>
         </div>
       </article>
       <article class="entry" id="vlaguard" data-paper="corresponding">
@@ -325,14 +332,12 @@
       <ol class="patents">
         <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言的图像处理方法</span><span data-zh="第二发明人">Second inventor</span><small><span data-zh="申请号">Application</span> 202611161948.4</small></div></li>
       </ol>
-      <details class="note other-patents">
-        <summary data-zh="其他在审申请">Other pending applications</summary>
-      <ol class="patents">
+      <p class="kicker" data-zh="实质审查 · 3 项">Under substantive examination · 3</p>
+      <ol class="patents other-patents">
         <li><div><span lang="zh-CN">一种约束驱动轨迹生成方法、系统、终端及存储介质</span><small data-zh="实质审查">Substantive examination</small></div></li>
         <li><div><span lang="zh-CN">一种柔性压力传感器及其制备方法</span><small data-zh="实质审查">Substantive examination</small></div></li>
-        <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言动作模型鲁棒训练方法</span><small data-zh="初步审查">Preliminary examination</small></div></li>
+        <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言动作模型鲁棒训练方法</span><small data-zh="实质审查">Substantive examination</small></div></li>
       </ol>
-      </details>
     </section>
     <section id="background">
       <h2 data-zh="个人经历">Experience &amp; education</h2>
