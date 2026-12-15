@@ -21,6 +21,34 @@ function setTheme(theme) {
   });
 }
 
+// Each curve interpolates between two profiles of the same wave.
+const horizon = one(".horizon svg");
+for (let i = 0; i <= 32; i++) {
+  const t = i / 32;
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", `M-20 ${135 + t * 165}
+    C180 ${310 - t * 275} 450 ${320 + t * 90} 640 ${245 + t * 109}
+    S854 ${82 + t * 220} 1020 ${202 + t * 117}
+    S1300 ${256 - t * 295} 1460 ${103 + t * 137}`);
+  path.setAttribute("opacity", .25 + .5 * t);
+  horizon.append(path);
+}
+
+const motion = one("#motion");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+function setMotion(enabled) {
+  root.classList.toggle("motion", enabled);
+  motion.ariaPressed = String(enabled);
+  motion.title = root.lang === "zh-CN"
+    ? (enabled ? "暂停动效" : "开启动效")
+    : (enabled ? "Pause animation" : "Enable animation");
+}
+motion.addEventListener("click", () => {
+  setMotion(!root.classList.contains("motion"));
+  preference("motion", motion.ariaPressed);
+});
+reducedMotion.addEventListener("change", () => setMotion(!reducedMotion.matches));
+
 // Keep the translation next to each text node, independent of item ordering.
 const translations = [];
 for (const [selector, attribute] of [["zh", ""], ["label", "aria-label"], ["alt", "alt"]]) {
@@ -41,6 +69,7 @@ function setLanguage(lang) {
   translations.forEach(update => update(zh));
   all("[data-lang]").forEach(button => button.ariaPressed = String(button.dataset.lang === lang));
   all(".themes button").forEach(button => button.title = button.getAttribute("aria-label"));
+  setMotion(root.classList.contains("motion"));
   revealActiveLink();
 }
 
@@ -133,6 +162,20 @@ videos.forEach(video => video.addEventListener("play", () => {
   videos.forEach(other => { if (other !== video) other.pause(); });
 }));
 
+const rollout = one("#rollout");
+const clips = all("[data-clip]");
+clips.forEach(button => button.addEventListener("click", () => {
+  if (button.ariaPressed !== "true") {
+    clips.forEach(item => item.ariaPressed = String(item === button));
+    const source = "assets/ego2multi/arx-r5-paired-" + button.dataset.clip;
+    rollout.setAttribute("aria-labelledby", button.id);
+    rollout.poster = source + ".jpg";
+    rollout.src = source + ".mp4";
+  }
+  // Native controls remain available if the browser requires another tap.
+  rollout.play().catch(() => {});
+}));
+
 const citation = one("#citation");
 const statusText = citation.querySelector("[role=status]");
 const bib = citation.querySelector("pre");
@@ -176,6 +219,7 @@ all("dialog").forEach(dialog => {
 
 const savedTheme = preference("theme-v2");
 setTheme(all(".themes button").some(button => button.dataset.theme === savedTheme) ? savedTheme : "ink");
+setMotion(!reducedMotion.matches && preference("motion") !== "false");
 setLanguage(preference("language") || (navigator.language.startsWith("zh") ? "zh" : "en"));
 root.classList.add("ready");
 showPanel(true);

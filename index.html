@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://jjjjqqqz101.github.io/">
   <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261216c">
-  <script src="script.js?v=20261216b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261216d">
+  <script src="script.js?v=20261216d" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -42,34 +42,50 @@
     <symbol id="quote" viewBox="0 0 24 24"><path d="M4 5h6v8l-5 6m-1-6h6M4 5v8m10-8h6v8l-5 6m-1-6h6m-6-8v8"/></symbol>
   </svg>
   <a class="skip" href="#work" data-zh="跳到研究栏目">Skip to research</a>
-  <header class="hero wrap" id="about-me">
-    <div class="intro">
-      <div class="topic"><span class="arm" aria-hidden="true"></span>Robot Learning <i></i> Embodied AI</div>
-      <h1><span>Jinquan Zhang</span> <span lang="zh-CN">张锦权</span></h1>
-      <p class="role" data-zh="深圳大学 · 人工智能硕士研究生">M.S. student in Artificial Intelligence · Shenzhen University</p>
-      <p class="bio" data-zh="货架上多了一件未见过商品，相机换了一个角度，传送履带上出现了堆积，机器人还能完成任务吗？我在真实机器人上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still complete its task when an unfamiliar product appears on a shelf, the camera angle changes, or items pile up on a conveyor belt? I study these scenarios on real robots to explore how post-training and fine-tuning can keep vision-language-action (VLA) models reliable as their surroundings change.</p>
-      <div class="contacts" id="contact">
-        <a href="mailto:2410815010@mails.szu.edu.cn"><svg class="icon"><use href="#email"/></svg>2410815010@mails.szu.edu.cn</a>
-        <a href="https://github.com/jjjjqqqz101"><svg class="icon"><use href="#git"/></svg>GitHub<svg class="icon tiny"><use href="#out"/></svg></a>
-      </div>
+  <header id="about-me">
+    <div class="horizon" aria-hidden="true">
+      <svg viewBox="0 0 1440 360" preserveAspectRatio="none"></svg>
     </div>
-    <div class="portrait">
-      <svg class="orbits" viewBox="0 0 400 300" aria-hidden="true">
-        <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="currentColor" opacity=".21"/></pattern></defs>
-        <rect width="400" height="300" fill="url(#dots)" class="grid"/>
-        <g stroke="currentColor" fill="none">
-          <ellipse cx="200" cy="150" rx="188" ry="93" transform="rotate(-28 200 150)"/>
-          <ellipse cx="200" cy="150" rx="179" ry="108" transform="rotate(27 200 150)" stroke-dasharray="4 5"/>
-          <circle cx="200" cy="150" r="117" opacity=".55"/>
-          <path d="M200 24v13m0 226v13M73 150h16m222 0h16"/>
-        </g>
-        <g fill="currentColor"><circle cx="200" cy="33" r="3"/><circle cx="317" cy="150" r="3"/><circle cx="83" cy="150" r="3"/><circle cx="200" cy="267" r="3"/></g>
-      </svg>
-      <img src="assets/web/jqz.webp" alt="Jinquan Zhang" width="480" height="489" fetchpriority="high">
-      <a class="pin p1" href="#vla">VLA</a>
-      <a class="pin p2" href="#aloha">π0.5</a>
-      <a class="pin p3" href="#research-interests">WAM</a>
-      <a class="pin p4" href="#sarf">SARF</a>
+    <div class="hero wrap">
+      <div class="intro">
+        <div class="topic"><span class="arm" aria-hidden="true"></span>Robot Learning <i></i> Embodied AI</div>
+        <h1><span>Jinquan Zhang</span> <span lang="zh-CN">张锦权</span></h1>
+        <p class="role" data-zh="深圳大学 · 人工智能硕士研究生">M.S. student in Artificial Intelligence · Shenzhen University</p>
+        <p class="bio"><span data-zh="货架上多了一件未见过商品，相机换了一个角度，传送履带上出现了堆积，机器人还能完成任务吗？我在真实机器人上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still complete its task when an unfamiliar product appears on a shelf, the camera angle changes, or items pile up on a conveyor belt? I test how post-training and fine-tuning keep vision-language-action (VLA) models reliable on real robots as their surroundings change. </span><span data-zh="在 ">In </span><a class="inline-project" href="https://logssim.github.io/Ego2Multi-website/" target="_blank" rel="noopener">Ego2Multi<svg class="icon tiny" aria-hidden="true"><use href="#out"/></svg></a><span data-zh=" 中，我们让机器人从人的第一视角示范中学习多视角操作。">, we use first-person human demonstrations to teach robots to work with multiple camera views.</span></p>
+        <p class="statement"><span data-zh="不能因为自己擅长 VLA，">Just because I specialize in VLA </span><span data-zh="就默认所有问题都要通过 VLA 解决">doesn’t mean every problem calls for a VLA model.</span></p>
+        <div class="contacts" id="contact">
+          <a href="mailto:2410815010@mails.szu.edu.cn"><svg class="icon"><use href="#email"/></svg>2410815010@mails.szu.edu.cn</a>
+          <a href="https://github.com/jjjjqqqz101"><svg class="icon"><use href="#git"/></svg>GitHub<svg class="icon tiny"><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <div class="portrait">
+        <svg class="orbits" viewBox="0 0 440 332" aria-hidden="true">
+          <defs>
+            <ellipse id="axis-a" cx="220" cy="166" rx="218" ry="105" transform="rotate(-28 220 166)"/>
+            <ellipse id="axis-b" cx="220" cy="166" rx="218" ry="105" transform="rotate(28 220 166)"/>
+          </defs>
+          <g fill="none" stroke="currentColor">
+            <use href="#axis-a" opacity=".86"/>
+            <use href="#axis-b" stroke-dasharray="3 5"/>
+            <circle cx="220" cy="166" r="125" opacity=".53"/>
+            <circle class="dial" cx="220" cy="166" r="132" stroke-width="5" stroke-dasharray="1 7.294"/>
+            <circle class="dial large" cx="220" cy="166" r="143" stroke-dasharray="62 42 6 69 80 40" stroke-width="1.4"/>
+            <path d="M220 15v17m0 268v17M69 166h17m268 0h17"/>
+            <use class="tracer" href="#axis-a" stroke-dasharray="52 995"/>
+            <use class="tracer return" href="#axis-b" stroke-dasharray="28 1019"/>
+          </g>
+          <g class="stars" fill="currentColor">
+            <circle cx="95" cy="166" r="2"/><circle cx="345" cy="166" r="2"/>
+            <circle cx="220" cy="41" r="2"/><circle cx="220" cy="291" r="2"/>
+            <path d="M135 22l1.6 5.4L142 29l-5.4 1.6L135 36l-1.6-5.4L128 29l5.4-1.6zM315 293l1.4 4.6 4.6 1.4-4.6 1.4-1.4 4.6-1.4-4.6-4.6-1.4 4.6-1.4z"/>
+          </g>
+        </svg>
+        <img src="assets/web/jqz.webp" alt="Jinquan Zhang" width="480" height="489" fetchpriority="high">
+        <a class="pin p1" href="#vla">VLA<span data-zh="真机实验">Real-robot study</span></a>
+        <a class="pin p2" href="#selected-projects">RUA<span data-zh="研究项目">Projects</span></a>
+        <a class="pin p3" href="#research-interests">WAM<span data-zh="研究兴趣">Research interests</span></a>
+        <a class="pin p4" href="#sarf">SARF<span data-zh="查看论文">Read paper</span></a>
+      </div>
     </div>
   </header>
   <div class="bar" id="work">
@@ -78,12 +94,15 @@
         <a href="#selected-publications" data-zh="论文">Publications</a>
         <a href="#vla" data-zh="VLA 专题">VLA study</a>
         <a href="#experiences" data-zh="真机演示">Demos</a>
-        <a href="#selected-projects" data-zh="开源项目">Projects</a>
+        <a href="#selected-projects" data-zh="研究项目">Projects</a>
         <a href="#achievements" data-zh="专利">Patents</a>
         <a href="#background" data-zh="个人经历">Experience</a>
         <a href="#news" data-zh="动态">News</a>
       </nav>
       <div class="preferences">
+        <button id="motion" aria-label="Animate profile" data-label="头像动效" aria-pressed="true">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path class="pause" d="M10 9v6m4-6v6"/><path class="start" d="M10 8.5v7l5.5-3.5Z" fill="currentColor" stroke="none"/></svg>
+        </button>
         <div class="themes" role="group" aria-label="Theme" data-label="配色">
           <button data-theme="ink" style="--swatch: #304d68" aria-label="Midnight" data-label="午夜蓝" aria-pressed="true"></button>
           <button data-theme="pine" style="--swatch: #26735c" aria-label="Forest" data-label="松林绿" aria-pressed="false"></button>
@@ -157,6 +176,7 @@
         <div>
           <div class="paper-meta">
             <div class="venue">AHSWN 2026</div>
+            <span data-zh="导师一作">Advisor as first author</span>
             <span data-zh="第二作者兼通讯作者">Second and corresponding author</span>
           </div>
           <h3><a href="https://arxiv.org/abs/2608.01028">VLAGuard: A Framework for Evaluating and Mitigating Physical Attention Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</a></h3>
@@ -170,15 +190,27 @@
           </div>
         </div>
       </article>
-      <article class="entry compact" id="ego2multi" data-paper="submitted">
-        <div class="record">
-          <div class="venue">RSS 2027</div>
-          <span class="submitted" data-zh="已投稿">Submitted</span>
-          <span data-zh="第二作者">Second author</span>
-        </div>
+      <article class="entry" id="ego2multi" data-paper="submitted">
+        <a class="figure" href="assets/ego2multi/overview.webp">
+          <img src="assets/ego2multi/overview.webp" width="1576" height="670" loading="lazy" alt="Ego2Multi pairs a human head-camera recording with a side view rendered in simulation for multi-view deployment" data-alt="Ego2Multi 从人类头戴相机采集到仿真补全侧视图，再到机器人多视角部署的流程">
+          <svg class="icon"><use href="#expand"/></svg>
+        </a>
         <div>
-          <h3>Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation</h3>
-          <p class="authors">J. Sheng, <strong>Jinquan Zhang</strong>, L. Lin, et al.</p>
+          <div class="paper-meta">
+            <div class="venue">RSS 2027</div>
+            <span class="submitted" data-zh="已投稿">Submitted</span>
+            <span data-zh="第二作者">Second author</span>
+          </div>
+          <h3><a href="https://arxiv.org/abs/2612.09895">Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation</a></h3>
+          <p class="authors">Juyi Sheng, <strong>Jinquan Zhang</strong>, Lihao Lin, Yue Mo, Jinglei Liang, Haojie Zhang, Dongfu Yin, Mengyuan Liu</p>
+          <p data-zh="只用一台头戴相机记录人类操作，再用 MuJoCo 回放生成同步侧视图。策略无需机器人示范，即可在配备正面和侧面相机的 xArm 与 ARX R5 上执行任务。">A single head camera captures human demonstrations. MuJoCo replay adds a synchronized side view so the policy can transfer to xArm and ARX R5 robots with fixed cameras, without robot demonstrations.</p>
+          <div class="links">
+            <a href="https://logssim.github.io/Ego2Multi-website/"><span data-zh="项目主页">Project</span><svg class="icon tiny"><use href="#out"/></svg></a>
+            <a href="https://arxiv.org/pdf/2612.09895"><svg class="icon"><use href="#file"/></svg>PDF</a>
+            <a href="https://github.com/LogSSim/Ego2Multi"><svg class="icon"><use href="#git"/></svg><span data-zh="代码">Code</span></a>
+            <a href="#ego2multi-project"><svg class="icon"><use href="#play"/></svg><span data-zh="真机演示">Demos</span></a>
+            <button data-cite="ego-cite"><svg class="icon"><use href="#quote"/></svg>BibTeX</button>
+          </div>
         </div>
       </article>
       <article class="entry compact" id="tactile-utility" data-paper="submitted">
@@ -251,7 +283,10 @@
     </section>
 
     <section id="experiences">
-      <h2 data-zh="真机演示">Robot demos</h2>
+      <div class="demo-heading">
+        <h2 data-zh="真机演示">Robot demos</h2>
+        <a href="#ego2multi-project" data-zh="Ego2Multi 双视角演示 →">Ego2Multi dual-view demos →</a>
+      </div>
       <div class="demos">
         <article id="fingereye">
           <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title" src="assets/io-demo1.mp4"></video>
@@ -288,7 +323,36 @@
     </section>
 
     <section id="selected-projects">
-      <h2 data-zh="开源项目">Open-source projects</h2>
+      <h2 data-zh="研究项目">Research projects</h2>
+      <article class="entry spotlight" id="ego2multi-project">
+        <div class="rollouts">
+          <video id="rollout" controls playsinline muted preload="none" poster="assets/ego2multi/arx-r5-paired-1.jpg" src="assets/ego2multi/arx-r5-paired-1.mp4" aria-labelledby="task-1"></video>
+          <div class="clip-info">
+            <span data-zh="ARX R5 · 斜视与俯视">ARX R5 · Oblique and overhead</span>
+            <span>4×</span>
+          </div>
+          <div class="clip-choices" role="group" aria-label="Choose a task" data-label="选择任务">
+            <button id="task-1" data-clip="1" aria-pressed="true" data-zh="柠檬入环">Lemon into ring</button>
+            <button id="task-2" data-clip="2" aria-pressed="false" data-zh="红色积木入碗">Red block into bowl</button>
+            <button id="task-3" data-clip="3" aria-pressed="false" data-zh="堆叠积木">Stack blocks</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="venue">Ego2Multi</div>
+          <h3><span data-zh="只看人的第一视角，">How can a robot learn </span><span data-zh="机器人如何学会多视角操作？">from a single head camera?</span></h3>
+          <p data-zh="机械臂挡住正面相机时，侧面相机仍能看清物体。我们为每个任务采集 50 次人类示范，用仿真补出侧面视角，让机器人在执行时能利用两个视角。">A side camera can still see the object when the arm blocks the front camera. We paired 50 human demonstrations per task with simulated side views so the robot can use both views during execution.</p>
+          <dl class="metrics">
+            <div><dt data-zh="真机总体成功率">Overall success</dt><dd>76.7%</dd></div>
+            <div><dt data-zh="正面遮挡成功率">With front view occluded</dt><dd>70.8%</dd></div>
+          </dl>
+          <small data-zh="真机结果汇总自 xArm 和 ARX R5。">Results across xArm and ARX R5.</small>
+          <div class="links">
+            <a href="https://logssim.github.io/Ego2Multi-website/"><span data-zh="项目主页">Project page</span><svg class="icon tiny"><use href="#out"/></svg></a>
+            <a href="#ego2multi"><svg class="icon"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+            <a href="https://github.com/LogSSim/Ego2Multi"><svg class="icon"><use href="#git"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
       <article class="entry" id="maskvla">
         <a class="figure" href="https://github.com/jjjjqqqz101/MaskVLA" aria-label="MaskVLA · GitHub">
           <img src="assets/mask.svg" width="540" height="300" alt="Isolating one target object in a tabletop scene" data-alt="用掩码在桌面场景中标出单个目标物体">
@@ -356,6 +420,7 @@
     <section id="news">
       <h2 data-zh="近期动态">News</h2>
       <dl class="history">
+        <dt>2026.12</dt><dd><a href="#ego2multi-project" data-zh="Ego2Multi 预印本已在 arXiv 公开，项目页提供代码和双视角真机演示。">Our Ego2Multi preprint is on arXiv, with code and dual-view robot demos on the project page.</a></dd>
         <dt>2026.08</dt><dd><a href="#sarf" data-zh="SARF 和 VLAGuard 预印本已在 arXiv 公开。">SARF and VLAGuard are available on arXiv.</a></dd>
         <dt>2026.06</dt><dd><a href="#sarf" data-zh="SARF 获 IROS 2026 接收。">SARF was accepted at IROS 2026.</a></dd>
         <dt>2026.05</dt><dd><a href="#vlaguard" data-zh="VLAGuard 获 AHSWN 接收。">VLAGuard was accepted by AHSWN.</a></dd>
@@ -377,6 +442,14 @@
     <button class="close" aria-label="Close" data-label="关闭">×</button>
     <img alt="">
   </dialog>
+  <template id="ego-cite">@misc{sheng2026ego2multi,
+  title = {{Ego2Multi}: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation},
+  author = {Sheng, Juyi and Zhang, Jinquan and Lin, Lihao and Mo, Yue and Liang, Jinglei and Zhang, Haojie and Yin, Dongfu and Liu, Mengyuan},
+  year = {2026},
+  eprint = {2612.09895},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2612.09895}
+}</template>
   <template id="sarf-cite">@inproceedings{zhang2026sarf,
   title = {Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking},
   author = {Zhang, Jinquan and Yin, Dongfu and Yang, Run and Yan, Yufeng and Tian, Zhen and Yu, F. Richard},

@@ -21,6 +21,8 @@ Open [the local preview](http://127.0.0.1:8000/). On GitHub Pages, the site is s
 - Papers with public records link to the abstract and PDF. The BibTeX buttons reference matching HTML templates. Keep author order and results consistent with the linked version. Space-separated values on each `data-paper` attribute control filter membership, including `first` and `submitted`. Counts are calculated from these entries. Include a submission label only while a paper is under consideration.
 - The [VLA study](https://jjjjqqqz101.github.io/#vla) uses [SARF Table III](https://arxiv.org/pdf/2608.03231#page=7). Each chart row stores its four percentages in `data-values` in the order average, pick and place, open drawer and stack. The meter and text show the average by default.
 - Demo videos use native playback with `preload="none"`. The WebP previews in `assets/web/` are derived from the original PNGs. Keep full-size paper figures and certificate links available.
+- The [Ego2Multi demos](https://jjjjqqqz101.github.io/#ego2multi-project) share one player. Each task's `data-clip` selects the matching numbered MP4 and JPEG in `assets/ego2multi/`. The footage is already at 4× speed.
+- The portrait links jump to research sections. The motion control pauses the orbit animation and page transitions. On the first visit the site respects the system's reduced-motion preference.
 - `script.js` manages panel selection, language, theme, citations, figure previews and video playback. `styles.css` defines eight palettes and the responsive layout. The first visit uses the Midnight palette and browser language, then the local language and theme preferences take priority.
 - Before deploying, check both languages, mobile widths, direct fragment links, video playback, citation copy and the files in the staged diff. Stage only public site files. Update the stylesheet and script version query strings when those files change.
 
@@ -30,5 +32,6 @@ The profile illustration, topical navigation, bilingual controls and publication
 
 - [SARF preprint](https://arxiv.org/abs/2608.03231)
 - [VLAGuard preprint](https://arxiv.org/abs/2608.01028) and [journal listing](https://www.oldcitypublishing.com/journals/ahswn-home/ahswn-issue-contents/ahswn-volume-63-number-3-4-2026/)
+- [Ego2Multi project](https://logssim.github.io/Ego2Multi-website/), [preprint](https://arxiv.org/abs/2612.09895) and [original overview, ARX R5 videos and posters](https://github.com/LogSSim/Ego2Multi-website/tree/main/assets)
 - [MaskVLA](https://github.com/jjjjqqqz101/MaskVLA)
 - [Aloha Pi0.5 LeRobot](https://github.com/jjjjqqqz101/aloha-pi05-lerobot)
