@@ -18,10 +18,10 @@ Open [the local preview](http://127.0.0.1:8000/). On GitHub Pages, the site is s
 
 - Edit the English text in `index.html`. The matching Chinese text is in the same element's `data-zh` attribute. Keep translated nodes text-only. Use `data-label` and `data-alt` for Chinese accessibility labels.
 - Each navigation link targets a section ID. Existing links such as `#selected-publications`, `#experiences`, `#achievements` and `#selected-projects` still work. Without JavaScript, all sections appear in order.
-- Each paper links to the paper record and PDF. Its citation button references a matching HTML template. Keep the author order and results consistent with the linked version.
+- Papers with public records link to the abstract and PDF. The BibTeX buttons reference matching HTML templates. Keep author order and results consistent with the linked version. Space-separated values on each `data-paper` attribute control filter membership, including `first` and `submitted`. Counts are calculated from these entries. Include a submission label only while a paper is under consideration.
 - The [VLA study](https://jjjjqqqz101.github.io/#vla) uses [SARF Table III](https://arxiv.org/pdf/2608.03231#page=7). Each chart row stores its four percentages in `data-values` in the order average, pick and place, open drawer and stack. The meter and text show the average by default.
 - Demo videos use native playback with `preload="none"`. The WebP previews in `assets/web/` are derived from the original PNGs. Keep full-size paper figures and certificate links available.
-- `script.js` manages panel selection, language, theme, citations, figure previews and video playback. `styles.css` defines three palettes and the responsive layout. The first visit uses the browser language, then the local language and theme preferences take priority.
+- `script.js` manages panel selection, language, theme, citations, figure previews and video playback. `styles.css` defines eight palettes and the responsive layout. The first visit uses the Midnight palette and browser language, then the local language and theme preferences take priority.
 - Before deploying, check both languages, mobile widths, direct fragment links, video playback, citation copy and the files in the staged diff. Stage only public site files. Update the stylesheet and script version query strings when those files change.
 
 ## References

@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://jjjjqqqz101.github.io/">
   <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261216">
-  <script src="script.js?v=20261216" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261216b">
+  <script src="script.js?v=20261216b" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@
   <a class="skip" href="#work" data-zh="跳到研究栏目">Skip to research</a>
   <header class="hero wrap" id="about-me">
     <div class="intro">
-      <div class="topic"><img src="assets/arm.svg" width="36" height="36" alt="">Robot Learning <i></i> Embodied AI</div>
+      <div class="topic"><span class="arm" aria-hidden="true"></span>Robot Learning <i></i> Embodied AI</div>
       <h1><span>Jinquan Zhang</span> <span lang="zh-CN">张锦权</span></h1>
       <p class="role" data-zh="深圳大学 · 人工智能硕士研究生">M.S. student in Artificial Intelligence · Shenzhen University</p>
       <p class="bio" data-zh="货架上多了一件商品，或相机换了一个角度，机器人还能抓对目标吗？我在真实机械臂上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still pick the right item when a shelf gets crowded or a camera moves? I study how post-training and fine-tuning help vision-language-action policies adapt to these changes on real robots.</p>
@@ -85,9 +85,14 @@
       </nav>
       <div class="preferences">
         <div class="themes" role="group" aria-label="Theme" data-label="配色">
-          <button data-theme="paper" aria-label="Paper" data-label="浅色" aria-pressed="true"></button>
-          <button data-theme="warm" aria-label="Warm" data-label="暖色" aria-pressed="false"></button>
-          <button data-theme="ink" aria-label="Midnight" data-label="深色" aria-pressed="false"></button>
+          <button data-theme="ink" style="--swatch: #304d68" aria-label="Midnight" data-label="午夜蓝" aria-pressed="true"></button>
+          <button data-theme="pine" style="--swatch: #26735c" aria-label="Forest" data-label="松林绿" aria-pressed="false"></button>
+          <button data-theme="iris" style="--swatch: #695799" aria-label="Iris" data-label="鸢尾紫" aria-pressed="false"></button>
+          <button data-theme="graphite" style="--swatch: #444449" aria-label="Graphite" data-label="石墨灰" aria-pressed="false"></button>
+          <button data-theme="warm" style="--swatch: #e9bf8d" aria-label="Sand" data-label="暖沙色" aria-pressed="false"></button>
+          <button data-theme="mist" style="--swatch: #a3d3c4" aria-label="Sea glass" data-label="雾青绿" aria-pressed="false"></button>
+          <button data-theme="sky" style="--swatch: #a4c7f3" aria-label="Glacier" data-label="冰川蓝" aria-pressed="false"></button>
+          <button data-theme="paper" style="--swatch: #fbfcfa" aria-label="Paper" data-label="纸白" aria-pressed="false"></button>
         </div>
         <button data-lang="en" aria-pressed="true">EN</button><button data-lang="zh" aria-pressed="false">中文</button>
       </div>
@@ -95,16 +100,28 @@
   </div>
   <main class="wrap">
     <section id="selected-publications">
-      <h2 data-zh="代表论文">Selected publications</h2>
-      <article class="entry" id="sarf">
+      <div class="pub-heading">
+        <h2 data-zh="学术论文">Research papers</h2>
+        <div class="filters" role="group" aria-label="Filter papers" data-label="筛选论文">
+          <button data-filter="all" aria-pressed="true"><span data-zh="全部">All</span> <b></b></button>
+          <button data-filter="first" aria-pressed="false"><span data-zh="第一作者">First author</span> <b></b></button>
+          <button data-filter="submitted" aria-pressed="false"><span data-zh="已投稿">Submitted</span> <b></b></button>
+        </div>
+      </div>
+      <article class="entry" id="sarf" data-paper="first">
         <a class="figure" href="assets/sarf-fig2.png">
           <img src="assets/web/sarf-fig2.webp" width="850" height="525" alt="SARF attention and visual encoder fine-tuning diagram" data-alt="SARF 注意力与视觉编码器微调方法图">
           <svg class="icon"><use href="#expand"/></svg>
         </a>
         <div>
-          <div class="venue">IROS 2026</div>
+          <div class="paper-meta">
+            <div class="venue">IROS 2026</div>
+            <span data-zh="第一作者">First author</span>
+            <span data-zh="硕士论文第 3、4 章">Thesis chapters 3 and 4</span>
+          </div>
           <h3><a href="https://arxiv.org/abs/2608.03231">Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking</a></h3>
           <p class="authors"><strong>Jinquan Zhang</strong>, Dongfu Yin, Run Yang, Yufeng Yan, Zhen Tian, F. Richard Yu</p>
+          <p class="reference">IEEE/RSJ International Conference on Intelligent Robots and Systems, 2026, pp. 8540–8547</p>
           <p data-zh="当物理贴片干扰机器人对目标的关注时，SARF 只微调视觉编码器，不增加推理开销。在同一贴片干扰下，PiPER 三项任务的平均成功率从 23% 提升到 65%。">SARF fine-tunes the visual encoder to keep a robot focused on the task despite a distracting patch. On PiPER, average success under the same patch rose from 23% to 65% with no extra inference cost.</p>
           <div class="links">
             <a href="https://arxiv.org/pdf/2608.03231"><svg class="icon"><use href="#file"/></svg>PDF</a>
@@ -114,21 +131,80 @@
           </div>
         </div>
       </article>
-      <article class="entry" id="vlaguard">
+      <article class="entry compact" id="transfer" data-paper="first">
+        <div class="record">
+          <div class="venue">IEEE RA-L</div>
+          <span data-zh="第一作者">First author</span>
+        </div>
+        <div>
+          <h3>Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies</h3>
+          <p class="authors"><strong>Jinquan Zhang</strong>, R. Yang, D. Yin, et al.</p>
+          <p class="reference">IEEE Robotics and Automation Letters <span data-zh="· 硕士论文第 5 章">· Thesis chapter 5</span></p>
+        </div>
+      </article>
+      <article class="entry" id="vlaguard" data-paper="corresponding">
         <a class="figure" href="assets/vlaguard-fig1.png">
           <img src="assets/web/vlaguard-fig1.webp" width="850" height="469" alt="VLAGuard evaluation and mitigation framework" data-alt="VLAGuard 评估与防御框架">
           <svg class="icon"><use href="#expand"/></svg>
         </a>
         <div>
-          <div class="venue">AHSWN 2026</div>
+          <div class="paper-meta">
+            <div class="venue">AHSWN 2026</div>
+            <span data-zh="第二作者兼通讯作者">Second and corresponding author</span>
+          </div>
           <h3><a href="https://arxiv.org/abs/2608.01028">VLAGuard: A Framework for Evaluating and Mitigating Physical Attention Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</a></h3>
           <p class="authors">Dongfu Yin, <strong>Jinquan Zhang</strong></p>
+          <p class="reference">Ad Hoc &amp; Sensor Wireless Networks, 2026, 63(3–4), pp. 183–213</p>
           <p data-zh="VLAGuard 评估物理贴片如何干扰机器人操作，并通过微调稳定时空注意力。在 2,000 次真机试验中，强干扰下的平均成功率从 23.0% 提升到 67.4%。">We tested how physical patches disrupt robot manipulation and trained the model to stabilize attention across frames. Across 2,000 real-world trials, average success under severe interference rose from 23.0% to 67.4%.</p>
           <div class="links">
             <a href="https://arxiv.org/pdf/2608.01028"><svg class="icon"><use href="#file"/></svg>PDF</a>
             <a href="https://www.oldcitypublishing.com/journals/ahswn-home/ahswn-issue-contents/ahswn-volume-63-number-3-4-2026/"><span data-zh="期刊目录">Journal</span><svg class="icon tiny"><use href="#out"/></svg></a>
             <button data-cite="guard-cite"><svg class="icon"><use href="#quote"/></svg>BibTeX</button>
           </div>
+        </div>
+      </article>
+      <article class="entry compact" id="ego2multi" data-paper="submitted">
+        <div class="record">
+          <div class="venue">RSS 2027</div>
+          <span class="submitted" data-zh="已投稿">Submitted</span>
+          <span data-zh="第二作者">Second author</span>
+        </div>
+        <div>
+          <h3>Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation</h3>
+          <p class="authors">J. Sheng, <strong>Jinquan Zhang</strong>, L. Lin, et al.</p>
+        </div>
+      </article>
+      <article class="entry compact" id="tactile-utility" data-paper="submitted">
+        <div class="record">
+          <div class="venue">ICRA 2027</div>
+          <span class="submitted" data-zh="已投稿">Submitted</span>
+          <span data-zh="第二作者">Second author</span>
+        </div>
+        <div>
+          <h3>Touch Only When It Matters: Counterfactual Tactile Utility for World-Model Planning</h3>
+          <p class="authors">R. Yang, <strong>Jinquan Zhang</strong>, H. Gao, et al.</p>
+        </div>
+      </article>
+      <article class="entry compact" id="core" data-paper="submitted">
+        <div class="record">
+          <div class="venue">RSS 2027</div>
+          <span class="submitted" data-zh="已投稿">Submitted</span>
+          <span data-zh="第三作者">Third author</span>
+        </div>
+        <div>
+          <h3>CORE: Learning Common Outcome Representations from Action-Free Visual Demonstrations for Robot Manipulation</h3>
+          <p class="authors">J. Sheng, M. Tan, <strong>Jinquan Zhang</strong>, et al.</p>
+        </div>
+      </article>
+      <article class="entry compact" id="skelewam" data-paper="submitted">
+        <div class="record">
+          <div class="venue">CVPR 2027</div>
+          <span class="submitted" data-zh="已投稿">Submitted</span>
+          <span data-zh="第三作者">Third author</span>
+        </div>
+        <div>
+          <h3>SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation</h3>
+          <p class="authors">J. Sheng, H. Wang, <strong>Jinquan Zhang</strong>, et al.</p>
         </div>
       </article>
     </section>
@@ -241,16 +317,22 @@
       <h2 data-zh="发明专利">Invention patents</h2>
       <p class="kicker" data-zh="已授权 · 3 项">Granted · 3</p>
       <ol class="patents">
-        <li><a href="assets/patent-certificate-2.png"><span lang="zh-CN">基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</span><small>ZL 2026 1 0211734.7 ↗</small></a></li>
-        <li><a href="assets/patent-certificate-1.png"><span lang="zh-CN">一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</span><small>ZL 2026 1 0219615.6 ↗</small></a></li>
-        <li><a href="assets/patent-certificate-3.png"><span lang="zh-CN">一种基于视觉语言模型的机器人操作方法、系统及终端</span><small>ZL 2026 1 0200293.0 ↗</small></a></li>
+        <li><a href="assets/patent-certificate-2.png"><span lang="zh-CN">基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</span><span data-zh="第二发明人">Second inventor</span><small>ZL202610211734.7 ↗</small></a></li>
+        <li><a href="assets/patent-certificate-1.png"><span lang="zh-CN">一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</span><span data-zh="第二发明人">Second inventor</span><small>ZL202610219615.6 ↗</small></a></li>
+        <li><a href="assets/patent-certificate-3.png"><span lang="zh-CN">一种基于视觉语言模型的机器人操作方法、系统及终端</span><span data-zh="第四发明人">Fourth inventor</span><small>ZL202610200293.0 ↗</small></a></li>
       </ol>
-      <p class="kicker" data-zh="审查中 · 3 项">Under review · 3</p>
+      <p class="kicker" data-zh="已受理 · 1 项">Application received · 1</p>
+      <ol class="patents">
+        <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言的图像处理方法</span><span data-zh="第二发明人">Second inventor</span><small><span data-zh="申请号">Application</span> 202611161948.4</small></div></li>
+      </ol>
+      <details class="note other-patents">
+        <summary data-zh="其他在审申请">Other pending applications</summary>
       <ol class="patents">
         <li><div><span lang="zh-CN">一种约束驱动轨迹生成方法、系统、终端及存储介质</span><small data-zh="实质审查">Substantive examination</small></div></li>
         <li><div><span lang="zh-CN">一种柔性压力传感器及其制备方法</span><small data-zh="实质审查">Substantive examination</small></div></li>
         <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言动作模型鲁棒训练方法</span><small data-zh="初步审查">Preliminary examination</small></div></li>
       </ol>
+      </details>
     </section>
     <section id="background">
       <h2 data-zh="个人经历">Experience &amp; education</h2>
@@ -290,9 +372,11 @@
     <button class="close" aria-label="Close" data-label="关闭">×</button>
     <img alt="">
   </dialog>
-  <template id="sarf-cite">@misc{zhang2026sarf,
+  <template id="sarf-cite">@inproceedings{zhang2026sarf,
   title = {Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking},
   author = {Zhang, Jinquan and Yin, Dongfu and Yang, Run and Yan, Yufeng and Tian, Zhen and Yu, F. Richard},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages = {8540--8547},
   year = {2026},
   eprint = {2608.03231},
   archivePrefix = {arXiv},

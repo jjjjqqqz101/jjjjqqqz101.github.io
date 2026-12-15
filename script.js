@@ -50,11 +50,27 @@ function revealActiveLink() {
   nav.scrollLeft = link.offsetLeft - (nav.clientWidth - link.clientWidth) / 2;
 }
 
+const papers = all("[data-paper]");
+const filters = all("[data-filter]");
+const matchesFilter = (paper, filter) =>
+  filter === "all" || paper.dataset.paper.split(" ").includes(filter);
+
+function filterPapers(filter) {
+  papers.forEach(paper => paper.hidden = !matchesFilter(paper, filter));
+  filters.forEach(button => button.ariaPressed = String(button.dataset.filter === filter));
+}
+filters.forEach(button => {
+  const filter = button.dataset.filter;
+  button.querySelector("b").textContent = papers.filter(paper => matchesFilter(paper, filter)).length;
+  button.addEventListener("click", () => filterPapers(filter));
+});
+
 // Native fragment links work without JavaScript and preserve shared URLs.
 function showPanel(initial = false) {
   const id = location.hash.slice(1);
   const target = document.getElementById(id);
-  if (target && !target.closest("main")) {
+  if (target?.closest("[data-paper]")?.hidden) filterPapers("all");
+  if (!initial && target && !target.closest("main")) {
     target.scrollIntoView();
     return;
   }
@@ -99,7 +115,7 @@ all("[data-lang]").forEach(button => button.addEventListener("click", () => {
 }));
 all(".themes button").forEach(button => button.addEventListener("click", () => {
   setTheme(button.dataset.theme);
-  preference("theme", button.dataset.theme);
+  preference("theme-v2", button.dataset.theme);
 }));
 
 const tasks = all(".tasks button");
@@ -158,7 +174,8 @@ all("dialog").forEach(dialog => {
   });
 });
 
-setTheme(preference("theme") || "paper");
+const savedTheme = preference("theme-v2");
+setTheme(all(".themes button").some(button => button.dataset.theme === savedTheme) ? savedTheme : "ink");
 setLanguage(preference("language") || (navigator.language.startsWith("zh") ? "zh" : "en"));
 root.classList.add("ready");
 showPanel(true);
