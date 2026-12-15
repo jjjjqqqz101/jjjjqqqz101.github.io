@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300">
+  <defs>
+    <pattern id="g" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9dbdb4"/></pattern>
+    <g id="cube" stroke-linejoin="round" stroke-width="2" stroke="#10675e">
+      <path fill="#20a890" d="M0 0l36-18 36 18v42L36 60 0 42Z"/>
+      <path fill="#9be3cc" d="M0 0l36 18L72 0 36-18Z"/>
+      <path fill="#08776b" d="M36 18v42l36-18V0Z"/>
+    </g>
+  </defs>
+  <rect width="540" height="300" fill="#f2f8f7"/>
+  <rect x="20" y="22" width="500" height="256" fill="url(#g)"/>
+  <g stroke="#6d8689" stroke-width="2" fill="#c3d3da" stroke-linejoin="round">
+    <path d="m35 95 28-14 28 14v32l-28 14-28-14Z"/><path d="m35 95 28 14 28-14m-28 14v32" fill="none"/>
+    <path d="M179 161v41a26 11 0 0 0 52 0v-41"/><ellipse cx="205" cy="161" rx="26" ry="11" fill="#dce7ed"/>
+  </g>
+  <use href="#cube" x="96" y="120"/>
+  <path stroke="#10675e" stroke-width="3" fill="none" d="M250 140h40m-11-11 11 11-11 11M333 100V75h25m70 0h25v25m0 80v25h-25m-70 0h-25v-25"/>
+  <use href="#cube" x="357" y="120"/>
+  <g font-family="monospace" font-weight="bold" fill="#205659" font-size="15" letter-spacing="2" text-anchor="middle"><text x="132" y="250">RGB</text><text x="393" y="250">TARGET MASK</text></g>
+</svg>

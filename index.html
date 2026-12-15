@@ -1,664 +1,312 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Academic homepage for Zhang Jinquan(张锦权), master's student at Shenzhen University. Research interests include robot learning, VLA, WAM, post-training, and fine-tuning."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Zhang Jinquan(张锦权) - Homepage" />
-    <meta
-      property="og:description"
-      content="Robot learning, VLA, WAM, post-training, fine-tuning, robust VLA policies, and real-robot systems."
-    />
-    <meta property="og:image" content="assets/jqz.png" />
-    <meta name="theme-color" content="#ffffff" />
-    <title>Zhang Jinquan(张锦权) - Homepage</title>
-    <link rel="canonical" href="https://jjjjqqqz101.github.io/" />
-    <link rel="stylesheet" href="styles.css?v=20260703-envelope-demo" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Zhang Jinquan(张锦权)",
-        "url": "https://jjjjqqqz101.github.io/",
-        "email": "mailto:2410815010@mails.szu.edu.cn",
-        "affiliation": {
-          "@type": "CollegeOrUniversity",
-          "name": "Shenzhen University"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Shenzhen",
-          "addressCountry": "China"
-        },
-        "sameAs": ["https://github.com/jjjjqqqz101"],
-        "knowsAbout": [
-          "Robot learning",
-          "Vision-language-action robots",
-          "World action models",
-          "Post-training",
-          "Fine-tuning",
-          "Robust VLA policies"
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="masthead">
-      <div class="masthead__inner-wrap">
-        <nav class="greedy-nav" aria-label="Primary navigation">
-          <a class="masthead__menu-item masthead__menu-item--lg" href="#about-me">Homepage</a>
-          <a class="masthead__menu-item" href="#about-me">About Me</a>
-          <a class="masthead__menu-item" href="#news">News</a>
-          <a class="masthead__menu-item" href="#achievements">Achievements</a>
-          <a class="masthead__menu-item" href="#selected-publications">Selected Publications</a>
-          <a class="masthead__menu-item" href="#selected-projects">Selected Projects</a>
-          <a class="masthead__menu-item" href="#experiences">Experiences</a>
-          <a class="masthead__menu-item" href="#contact">Contact</a>
-          <div class="masthead-language-switcher language-switcher__controls" role="group" aria-label="Language switcher">
-            <button class="language-switcher__button is-active" type="button" data-language-option="en" aria-pressed="true">
-              EN
-            </button>
-            <button class="language-switcher__button" type="button" data-language-option="zh" aria-pressed="false">
-              中文
-            </button>
-          </div>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jinquan Zhang · 张锦权 | Robot Learning</title>
+  <meta name="description" content="Jinquan Zhang (张锦权), Shenzhen University. Robot learning research, real-world manipulation videos, VLA robustness, and open-source projects.">
+  <link rel="canonical" href="https://jjjjqqqz101.github.io/">
+  <meta property="og:title" content="Jinquan Zhang · 张锦权 | Robot Learning">
+  <meta property="og:description" content="Research on robust vision-language-action policies, real-robot demonstrations and open-source projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jjjjqqqz101.github.io/">
+  <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
+  <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261216">
+  <script src="script.js?v=20261216" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jinquan Zhang",
+      "alternateName": ["张锦权", "Zhang Jinquan"],
+      "url": "https://jjjjqqqz101.github.io/",
+      "image": "https://jjjjqqqz101.github.io/assets/jqz.png",
+      "email": "mailto:2410815010@mails.szu.edu.cn",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Shenzhen University"},
+      "sameAs": ["https://github.com/jjjjqqqz101"],
+      "knowsAbout": ["Robot learning", "Vision-language-action models", "World action models", "Post-training"]
+    }
+  </script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path d="M9 22v-3.5c-4 1-4-2-6-2.5m12 6v-4a3.6 3.6 0 0 0-1-2.7c3.3-.4 6.7-1.6 6.7-7a5.6 5.6 0 0 0-1.5-3.9c.2-1.1.2-2.3-.2-3.4-1.3.1-2.7.7-4 1.6a14 14 0 0 0-6 0C7.7 1.7 6.3 1.1 5 1c-.4 1.1-.4 2.3-.2 3.4a5.6 5.6 0 0 0-1.5 3.9c0 5.4 3.4 6.6 6.7 7A3.6 3.6 0 0 0 9 18"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="m10 7 7 5-7 5z"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H4v20h16V8zM14 2v6h6M8 12h8m-8 4h6"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6M4 14v6h6"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M4 5h6v8l-5 6m-1-6h6M4 5v8m10-8h6v8l-5 6m-1-6h6m-6-8v8"/></symbol>
+  </svg>
+  <a class="skip" href="#work" data-zh="跳到研究栏目">Skip to research</a>
+  <header class="hero wrap" id="about-me">
+    <div class="intro">
+      <div class="topic"><img src="assets/arm.svg" width="36" height="36" alt="">Robot Learning <i></i> Embodied AI</div>
+      <h1><span>Jinquan Zhang</span> <span lang="zh-CN">张锦权</span></h1>
+      <p class="role" data-zh="深圳大学 · 人工智能硕士研究生">M.S. student in Artificial Intelligence · Shenzhen University</p>
+      <p class="bio" data-zh="货架上多了一件商品，或相机换了一个角度，机器人还能抓对目标吗？我在真实机械臂上研究这个问题，探索如何通过后训练和微调，让视觉语言动作模型（VLA）在环境变化时依然可靠。">Can a robot still pick the right item when a shelf gets crowded or a camera moves? I study how post-training and fine-tuning help vision-language-action policies adapt to these changes on real robots.</p>
+      <div class="contacts" id="contact">
+        <a href="mailto:2410815010@mails.szu.edu.cn"><svg class="icon"><use href="#email"/></svg>2410815010@mails.szu.edu.cn</a>
+        <a href="https://github.com/jjjjqqqz101"><svg class="icon"><use href="#git"/></svg>GitHub<svg class="icon tiny"><use href="#out"/></svg></a>
       </div>
-    </header>
-
-    <main id="main" class="layout" role="main">
-      <aside class="sidebar sticky" aria-label="Profile summary">
-        <section class="profile-box" itemscope itemtype="https://schema.org/Person">
-          <img
-            class="author__avatar"
-            src="assets/jqz.png"
-            alt="Zhang Jinquan(张锦权)"
-            width="220"
-            height="220"
-          />
-          <div class="author__content">
-            <h1 class="author__name" itemprop="name">Zhang Jinquan(张锦权)</h1>
-            <p class="author__bio">M.S. Student, Shenzhen University</p>
+    </div>
+    <div class="portrait">
+      <svg class="orbits" viewBox="0 0 400 300" aria-hidden="true">
+        <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="currentColor" opacity=".21"/></pattern></defs>
+        <rect width="400" height="300" fill="url(#dots)" class="grid"/>
+        <g stroke="currentColor" fill="none">
+          <ellipse cx="200" cy="150" rx="188" ry="93" transform="rotate(-28 200 150)"/>
+          <ellipse cx="200" cy="150" rx="179" ry="108" transform="rotate(27 200 150)" stroke-dasharray="4 5"/>
+          <circle cx="200" cy="150" r="117" opacity=".55"/>
+          <path d="M200 24v13m0 226v13M73 150h16m222 0h16"/>
+        </g>
+        <g fill="currentColor"><circle cx="200" cy="33" r="3"/><circle cx="317" cy="150" r="3"/><circle cx="83" cy="150" r="3"/><circle cx="200" cy="267" r="3"/></g>
+      </svg>
+      <img src="assets/web/jqz.webp" alt="Jinquan Zhang" width="480" height="489" fetchpriority="high">
+      <a class="pin p1" href="#vla">VLA</a>
+      <a class="pin p2" href="#aloha">π0.5</a>
+      <a class="pin p3" href="#research-interests">WAM</a>
+      <a class="pin p4" href="#sarf">SARF</a>
+    </div>
+  </header>
+  <div class="bar" id="work">
+    <div class="wrap bar-inner">
+      <nav aria-label="Research" data-label="研究栏目">
+        <a href="#selected-publications" data-zh="论文">Publications</a>
+        <a href="#vla" data-zh="VLA 专题">VLA study</a>
+        <a href="#experiences" data-zh="真机演示">Demos</a>
+        <a href="#selected-projects" data-zh="开源项目">Projects</a>
+        <a href="#achievements" data-zh="专利">Patents</a>
+        <a href="#background" data-zh="个人经历">Experience</a>
+        <a href="#news" data-zh="动态">News</a>
+      </nav>
+      <div class="preferences">
+        <div class="themes" role="group" aria-label="Theme" data-label="配色">
+          <button data-theme="paper" aria-label="Paper" data-label="浅色" aria-pressed="true"></button>
+          <button data-theme="warm" aria-label="Warm" data-label="暖色" aria-pressed="false"></button>
+          <button data-theme="ink" aria-label="Midnight" data-label="深色" aria-pressed="false"></button>
+        </div>
+        <button data-lang="en" aria-pressed="true">EN</button><button data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </div>
+  <main class="wrap">
+    <section id="selected-publications">
+      <h2 data-zh="代表论文">Selected publications</h2>
+      <article class="entry" id="sarf">
+        <a class="figure" href="assets/sarf-fig2.png">
+          <img src="assets/web/sarf-fig2.webp" width="850" height="525" alt="SARF attention and visual encoder fine-tuning diagram" data-alt="SARF 注意力与视觉编码器微调方法图">
+          <svg class="icon"><use href="#expand"/></svg>
+        </a>
+        <div>
+          <div class="venue">IROS 2026</div>
+          <h3><a href="https://arxiv.org/abs/2608.03231">Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking</a></h3>
+          <p class="authors"><strong>Jinquan Zhang</strong>, Dongfu Yin, Run Yang, Yufeng Yan, Zhen Tian, F. Richard Yu</p>
+          <p data-zh="当物理贴片干扰机器人对目标的关注时，SARF 只微调视觉编码器，不增加推理开销。在同一贴片干扰下，PiPER 三项任务的平均成功率从 23% 提升到 65%。">SARF fine-tunes the visual encoder to keep a robot focused on the task despite a distracting patch. On PiPER, average success under the same patch rose from 23% to 65% with no extra inference cost.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2608.03231"><svg class="icon"><use href="#file"/></svg>PDF</a>
+            <a href="#vla"><svg class="icon"><use href="#chart"/></svg><span data-zh="实验结果">Results</span></a>
+            <a href="#sarf-demo"><svg class="icon"><use href="#play"/></svg><span data-zh="视频">Video</span></a>
+            <button data-cite="sarf-cite"><svg class="icon"><use href="#quote"/></svg>BibTeX</button>
           </div>
-          <ul class="author__urls">
-            <li class="icon-row">
-              <span class="icon-row__icon" aria-hidden="true">🏫</span>
-              <span>Shenzhen University</span>
-            </li>
-            <li class="icon-row">
-              <span class="icon-row__icon" aria-hidden="true">📍</span>
-              <span>Shenzhen, China</span>
-            </li>
-            <li class="icon-row">
-              <span class="icon-row__icon" aria-hidden="true">✉️</span>
-              <span>2410815010@mails.szu.edu.cn</span>
-            </li>
-            <li>
-              <a class="icon-row" href="https://github.com/jjjjqqqz101">
-                <span class="icon-row__icon" aria-hidden="true">💻</span>
-                <span>GitHub</span>
-              </a>
-            </li>
-            <li class="language-switcher">
-              <div class="language-switcher__label">
-                <span class="icon-row__icon" aria-hidden="true">🌐</span>
-                <span>Language</span>
-              </div>
-              <div class="language-switcher__controls" role="group" aria-label="Language switcher">
-                <button class="language-switcher__button is-active" type="button" data-language-option="en" aria-pressed="true">
-                  EN
-                </button>
-                <button class="language-switcher__button" type="button" data-language-option="zh" aria-pressed="false">
-                  中文
-                </button>
-              </div>
-            </li>
-          </ul>
-        </section>
-      </aside>
-
-      <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            <span class="anchor" id="about-me"></span>
-            <h1><span class="heading-icon" aria-hidden="true">👋</span>About Me</h1>
-            <ul class="icon-list about-highlights">
-              <li data-icon="🎓">
-                I am <strong>Zhang Jinquan(张锦权)</strong>, an Artificial Intelligence master's
-                student at <strong>Shenzhen University</strong> and a member of the World Model
-                Group at the <strong>Guangdong Laboratory of Artificial Intelligence and Digital
-                Economy (Shenzhen)</strong>, led by <strong>Tian Qi (田奇)</strong>, Chief Scientist of
-                Huawei Terminal BG. I received my bachelor's degree from
-                <strong>Jiangsu University</strong>.
-              </li>
-              <li data-icon="🤖">
-                My research focuses on <strong>robot learning</strong> and real-world robustness of
-                <strong>VLA / WAM</strong> models, especially post-training and fine-tuning for
-                physical environments.
-              </li>
-              <li data-icon="🏆">
-                My work has been accepted by <strong>IROS</strong> and <strong>AHSWN</strong>, and I
-                have filed multiple invention patents.
-              </li>
-              <li data-icon="💼">
-                I am currently interning at <strong>Roboscience</strong>, working on VLA / WAM
-                fine-tuning and post-training for strong simulation performance and physical-world
-                robustness, including robot evaluations in large shopping-mall and supermarket
-                shelf scenarios.
-              </li>
-            </ul>
-            <p class="job-notice">
-              <span class="job-notice__icon" aria-hidden="true">📢📢</span>
-              <span>
-                I hope to join a dynamic and goal-driven robotics team. If you are interested,
-                please email me at 2410815010@mails.szu.edu.cn.
-              </span>
-            </p>
-
-            <span class="anchor" id="news"></span>
-            <h1><span class="heading-icon" aria-hidden="true">✨</span>News</h1>
-            <ul class="icon-list">
-              <li data-icon="🏆">
-                <em>2026.06</em>: My paper
-                <strong>Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots
-                Against Physical Attention Hijacking</strong>
-                was accepted by IROS 2026.
-              </li>
-              <li data-icon="🏆">
-                <em>2026.05</em>: My paper
-                <strong>VLAGuard: A Framework for Evaluating and Mitigating Physical Attention
-                Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</strong>
-                was accepted by the journal AHSWN.
-              </li>
-              <li data-icon="✅">
-                <em>2026.05</em>: My invention patent
-                <strong>基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</strong>
-                was granted. Patent No.: ZL 2026 1 0211734.7.
-              </li>
-              <li data-icon="✅">
-                <em>2026.05</em>: My invention patent
-                <strong>一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</strong>
-                was granted. Patent No.: ZL 2026 1 0219615.6.
-              </li>
-              <li data-icon="✅">
-                <em>2026.05</em>: My invention patent
-                <strong>一种基于视觉语言模型的机器人操作方法、系统及终端</strong>
-                was granted. Patent No.: ZL 2026 1 0200293.0.
-              </li>
-            </ul>
-
-            <span class="anchor" id="achievements"></span>
-            <h1><span class="heading-icon" aria-hidden="true">🏅</span>Achievements</h1>
-            <h2><span class="subheading-icon" aria-hidden="true">📄</span>Papers</h2>
-            <ul class="icon-list">
-              <li data-icon="🏆">
-                <strong>Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots
-                Against Physical Attention Hijacking</strong>. Accepted by IROS 2026.
-              </li>
-              <li data-icon="🏆">
-                <strong>VLAGuard: A Framework for Evaluating and Mitigating Physical Attention
-                Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</strong>.
-                Accepted by AHSWN.
-              </li>
-            </ul>
-
-            <h2><span class="subheading-icon" aria-hidden="true">📜</span>Patents</h2>
-            <ul class="icon-list">
-              <li data-icon="✅">
-                <strong>基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</strong>.
-                Granted. Patent No.: ZL 2026 1 0211734.7.
-              </li>
-              <li data-icon="✅">
-                <strong>一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</strong>.
-                Granted. Patent No.: ZL 2026 1 0219615.6.
-              </li>
-              <li data-icon="✅">
-                <strong>一种基于视觉语言模型的机器人操作方法、系统及终端</strong>.
-                Granted. Patent No.: ZL 2026 1 0200293.0.
-              </li>
-              <li data-icon="📝">
-                <strong>一种约束驱动轨迹生成方法、系统、终端及存储介质</strong>. Status: under
-                substantive examination.
-              </li>
-              <li data-icon="📝">
-                <strong>一种柔性压力传感器及其制备方法</strong>. Status: under substantive
-                examination.
-              </li>
-              <li data-icon="🔎">
-                <strong>一种基于未来潜在表征一致性约束的视觉语言动作模型鲁棒训练方法</strong>.
-                Status: under preliminary examination.
-              </li>
-            </ul>
-            <div
-              class="patent-certificate-gallery patent-certificate-carousel"
-              data-certificate-carousel
-              data-certificate-active="1"
-              aria-label="Granted patent certificates"
-            >
-              <button
-                class="patent-certificate-carousel__button"
-                type="button"
-                aria-label="Previous patent certificate"
-                data-certificate-prev
-              >
-                ‹
-              </button>
-              <div class="patent-certificate-carousel__stage" data-certificate-stage>
-                <figure class="patent-certificate-card is-left" data-certificate-slide>
-                  <a href="assets/patent-certificate-2.png" target="_blank" rel="noopener">
-                    <img
-                      src="assets/patent-certificate-2.png"
-                      alt="Patent certificate for ZL 2026 1 0211734.7"
-                      loading="lazy"
-                    />
-                  </a>
-                  <figcaption>Certificate - ZL 2026 1 0211734.7</figcaption>
-                </figure>
-                <figure class="patent-certificate-card is-center" data-certificate-slide>
-                  <a href="assets/patent-certificate-1.png" target="_blank" rel="noopener">
-                    <img
-                      src="assets/patent-certificate-1.png"
-                      alt="Patent certificate for ZL 2026 1 0219615.6"
-                      loading="lazy"
-                    />
-                  </a>
-                  <figcaption>Certificate - ZL 2026 1 0219615.6</figcaption>
-                </figure>
-                <figure class="patent-certificate-card is-right" data-certificate-slide>
-                  <a href="assets/patent-certificate-3.png" target="_blank" rel="noopener">
-                    <img
-                      src="assets/patent-certificate-3.png"
-                      alt="Patent certificate for ZL 2026 1 0200293.0"
-                      loading="lazy"
-                    />
-                  </a>
-                  <figcaption>Certificate - ZL 2026 1 0200293.0</figcaption>
-                </figure>
-              </div>
-              <button
-                class="patent-certificate-carousel__button"
-                type="button"
-                aria-label="Next patent certificate"
-                data-certificate-next
-              >
-                ›
-              </button>
-              <div
-                class="patent-certificate-carousel__counter"
-                aria-live="polite"
-                data-certificate-counter
-              >
-                2 / 3
-              </div>
-            </div>
-
-            <span class="anchor" id="selected-publications"></span>
-            <h1><span class="heading-icon" aria-hidden="true">📄</span>Selected Publications</h1>
-            <h2><span class="subheading-icon" aria-hidden="true">🤖</span>Robot Learning and VLA Robustness</h2>
-            <div class="paper-box">
-              <div class="paper-box-image">
-                <div>
-                  <div class="badge">IROS 2026</div>
-                  <img
-                    src="assets/sarf-fig2.png"
-                    alt="SARF paper overview figure"
-                    width="100%"
-                  />
-                </div>
-              </div>
-              <div class="paper-box-text">
-                <p>
-                  <strong>Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action
-                  Robots Against Physical Attention Hijacking</strong>
-                </p>
-                <p><strong>Zhang Jinquan(张锦权)</strong> <em>et al.</em></p>
-                <ul class="icon-list paper-points">
-                  <li data-icon="🔎">
-                    Identifies policy-critical action-to-vision attention hijacking, where physical
-                    adversarial patches divert action-conditioned attention away from task-relevant
-                    regions.
-                  </li>
-                  <li data-icon="🧩">
-                    Proposes AGSD, an EOT-optimized printable patch that jointly hijacks
-                    policy-critical attention and disrupts vision-language semantic alignment.
-                  </li>
-                  <li data-icon="🛡️">
-                    Introduces SARF, a zero-inference-overhead defense that fine-tunes only the
-                    visual encoder using feature anchoring, attention correction, and
-                    language-guided geometric consistency.
-                  </li>
-                  <li data-icon="📈">
-                    Reduces OpenVLA failure under AGSD from 100% to 17.0-56.8% on LIBERO and
-                    improves real PiPER success from 9.7% to 61.7%.
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="paper-box">
-              <div class="paper-box-image">
-                <div>
-                  <div class="badge">AHSWN 2026</div>
-                  <img
-                    src="assets/vlaguard-fig1.png"
-                    alt="VLAGuard framework overview figure"
-                    width="100%"
-                  />
-                </div>
-              </div>
-              <div class="paper-box-text">
-                <p>
-                  <strong>VLAGuard: A Framework for Evaluating and Mitigating Physical Attention
-                  Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</strong>
-                </p>
-                <p><strong>Zhang Jinquan(张锦权)</strong> <em>et al.</em></p>
-                <ul class="icon-list paper-points">
-                  <li data-icon="🛰️">
-                    Studies VLA robots as mobile edge nodes in WSN-assisted smart environments and
-                    evaluates their robustness against physical adversarial threats.
-                  </li>
-                  <li data-icon="🔎">
-                    Introduces VASA, a printable-patch stress test that distracts
-                    action-conditioned cross-attention through policy-critical attention hijacking.
-                  </li>
-                  <li data-icon="🛡️">
-                    Proposes APFT, a zero-inference-overhead defense that stabilizes
-                    spatial-temporal attention and enforces geometric consistency.
-                  </li>
-                  <li data-icon="📈">
-                    Reduces OpenVLA failure from 100.0% to 25.9% in LIBERO and improves real-world
-                    success from 23.0% to 67.4% across 2,000 severe patch-attack trials.
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <span class="anchor" id="selected-projects"></span>
-            <h1><span class="heading-icon" aria-hidden="true">🛠️</span>Selected Projects</h1>
-            <h2><span class="subheading-icon" aria-hidden="true">🧪</span>Real-Robot Learning Systems</h2>
-            <div class="paper-box">
-              <div class="paper-box-image">
-                <div>
-                  <div class="badge">Project 2026</div>
-                  <img
-                    src="assets/aloha.png"
-                    alt="Aloha Pi0.5 LeRobot project overview"
-                    width="100%"
-                  />
-                </div>
-              </div>
-              <div class="paper-box-text">
-                <p>
-                  <a href="https://github.com/jjjjqqqz101/aloha-pi05-lerobot">
-                    Aloha Pi0.5 LeRobot: A Real-Robot Learning Pipeline
-                  </a>
-                </p>
-                <p><strong>Zhang Jinquan(张锦权)</strong></p>
-                <ul class="icon-list paper-points">
-                  <li data-icon="🧰">
-                    Builds an end-to-end pipeline for AlohaMini teleoperation, LeRobot-format
-                    datasets, dataset cleaning, Pi0.5 training, and 4090-to-Orin remote inference.
-                  </li>
-                  <li data-icon="⚡">
-                    Separates real-time robot IO and safety on Orin from heavy VLA policy inference
-                    on a remote GPU server.
-                  </li>
-                  <li data-icon="📚">
-                    Provides public engineering documentation for reproducible real-robot learning
-                    without exposing private datasets, paths, IPs, or hardware identifiers.
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <span class="anchor" id="research-interests"></span>
-            <h1><span class="heading-icon" aria-hidden="true">🔬</span>Research Interests</h1>
-            <ul class="icon-list">
-              <li data-icon="🤖"><strong>Robot Learning</strong>: data-driven manipulation, real-robot systems, and closed-loop deployment.</li>
-              <li data-icon="👁️"><strong>VLA</strong>: Vision-Language-Action policies for general robotic manipulation.</li>
-              <li data-icon="🌐"><strong>WAM</strong>: World Action Models for action-aware embodied prediction and planning.</li>
-              <li data-icon="🧭"><strong>Post-Training</strong>: adapting pretrained robot policies for downstream tasks and robustness.</li>
-              <li data-icon="🔧"><strong>Fine-Tuning</strong>: structure-aware and parameter-efficient adaptation for embodied models.</li>
-            </ul>
-
-            <span class="anchor" id="experiences"></span>
-            <h1><span class="heading-icon" aria-hidden="true">💼</span>Experiences</h1>
-            <h2><span class="subheading-icon" aria-hidden="true">🎥</span>Demo Videos</h2>
-            <div class="demo-carousel" data-carousel>
-              <button
-                class="demo-carousel__button demo-carousel__button--prev"
-                type="button"
-                aria-label="Previous demo"
-                data-carousel-prev
-              >
-                ‹
-              </button>
-              <div class="demo-carousel__viewport">
-                <div class="demo-carousel__track" data-carousel-track>
-                  <div class="video-showcase" data-carousel-slide>
-                    <div class="video-frame">
-                      <video controls playsinline preload="metadata" poster="assets/io-demo1-poster.png">
-                        <source src="assets/io-demo1.mp4" type="video/mp4" />
-                        Your browser does not support the video tag.
-                      </video>
-                    </div>
-                    <div class="video-caption">
-                      <p><strong>FingerEye-Based Dexterous Manipulation Demo</strong></p>
-                      <ul class="icon-list">
-                        <li data-icon="🧠">
-                          This work builds on Roboscience's <strong>FingerEye</strong> model, with
-                          our own algorithmic improvements for real-robot deployment.
-                        </li>
-                        <li data-icon="🔁">
-                          During post-training, we found that mixing successful model-inference data
-                          with human teleoperation data works better than training only on manually
-                          collected teleoperation data.
-                        </li>
-                        <li data-icon="🏗️">
-                          Based on this finding, we designed an automated architecture for collecting
-                          successful datasets from the model inference stage.
-                        </li>
-                        <li data-icon="⭐">
-                          We combine human scoring with scoring from the Qwen vision-language model,
-                          producing thousands of high-quality real-robot post-training samples.
-                        </li>
-                        <li data-icon="📈">
-                          Compared with training on pure human teleoperation data, the mixed-data
-                          setting improved real-robot inference success by nearly
-                          <strong>30%</strong>, validating our hypothesis.
-                        </li>
-                        <li data-icon="🚀">
-                          We are accelerating the write-up of this work and hope to share it on arXiv
-                          and at ICRA 2027 for discussion on stable and robust real-robot deployment.
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="video-showcase" data-carousel-slide>
-                    <div class="video-frame">
-                      <video controls playsinline preload="metadata" poster="assets/io-demo5-poster.png">
-                        <source src="assets/io-demo5.mp4" type="video/mp4" />
-                        Your browser does not support the video tag.
-                      </video>
-                    </div>
-                    <div class="video-caption">
-                      <p><strong>FingerEye-Based Envelope Opening Demo</strong></p>
-                      <ul class="icon-list">
-                        <li data-icon="✉️">
-                          This demo extends our <strong>FingerEye</strong>-based real-robot
-                          manipulation work to an envelope-opening task.
-                        </li>
-                        <li data-icon="👁️">
-                          The robot must coordinate close-range perception and finger-level contact
-                          control to grasp, stabilize, and open a flexible envelope.
-                        </li>
-                        <li data-icon="🧠">
-                          Compared with rigid-object manipulation, this task stresses fine-grained
-                          dexterity, deformable-object interaction, and robust execution under small
-                          contact changes.
-                        </li>
-                        <li data-icon="🧪">
-                          We use this task as a practical real-world stress test for the FingerEye
-                          project, pushing the policy toward useful everyday manipulation skills.
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="video-showcase" data-carousel-slide>
-                    <div class="video-frame">
-                      <video controls playsinline preload="metadata" poster="assets/io-demo2-poster.png">
-                        <source src="assets/io-demo2.mp4?v=20260619-noaudio" type="video/mp4" />
-                        Your browser does not support the video tag.
-                      </video>
-                    </div>
-                    <div class="video-caption">
-                      <p><strong>Unified Pi0.5 LoRA Demo on the Songling PIPER Manipulator</strong></p>
-                      <ul class="icon-list">
-                        <li data-icon="🤖">
-                          This demo shows the same Pi0.5 policy after real-robot LoRA fine-tuning on
-                          the Songling PIPER manipulator.
-                        </li>
-                        <li data-icon="🧩">
-                          All three tasks are completed by a single checkpoint, highlighting
-                          cross-task consistency instead of task-specific model switching.
-                        </li>
-                        <li data-icon="🌊">
-                          We smooth both model outputs and arm execution, because real-world robots
-                          should be measured not only by task success, but also by the fluidity and
-                          stability of their motions.
-                        </li>
-                        <li data-icon="🏠">
-                          Our broader goal is to move beyond lab-only demonstrations and build robots
-                          that can operate gracefully in everyday human environments.
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="video-showcase" data-carousel-slide>
-                    <div class="video-frame">
-                      <video controls playsinline preload="metadata" poster="assets/io-demo3-poster.png?v=20260619-muted">
-                        <source src="assets/io-demo3.mp4?v=20260619-muted" type="video/mp4" />
-                        Your browser does not support the video tag.
-                      </video>
-                    </div>
-                    <div class="video-caption">
-                      <p><strong>Qwen + Flow-Matching VLA Generalization Demo</strong></p>
-                      <ul class="icon-list">
-                        <li data-icon="🧠">
-                          This demo explores a VLA policy that combines a <strong>Qwen</strong>
-                          vision-language backbone with a <strong>flow-matching action head</strong>,
-                          connecting high-level semantic understanding with continuous robot control.
-                        </li>
-                        <li data-icon="🧪">
-                          We first validated the framework in LIBERO, achieving over
-                          <strong>90%</strong> success across all four suites and reaching
-                          <strong>97.6%</strong> on the Spatial suite.
-                        </li>
-                        <li data-icon="🤝">
-                          We further evaluated the same direction on real ALOHA hardware and compared
-                          it with the native JAX-format Pi0.5 model under extensive real-robot trials.
-                        </li>
-                        <li data-icon="🌈">
-                          Across same-category objects with unseen colors, novel distractors entering
-                          the robot camera view, and substantially different backgrounds, the
-                          Qwen + flow-matching VLA showed stronger cross-object and cross-background
-                          generalization.
-                        </li>
-                        <li data-icon="🚀">
-                          These results suggest that stronger semantic grounding and generative action
-                          modeling can improve the path from simulation benchmarks to robust
-                          real-world manipulation.
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="video-showcase" data-carousel-slide>
-                    <div class="video-frame">
-                      <video controls playsinline preload="metadata" poster="assets/io-demo4-poster.png">
-                        <source src="assets/io-demo4.mp4?v=20260619-noaudio" type="video/mp4" />
-                        Your browser does not support the video tag.
-                      </video>
-                    </div>
-                    <div class="video-caption">
-                      <p><strong>SARF: Robust Fine-Tuning Against Physical Attention Hijacking</strong></p>
-                      <ul class="icon-list">
-                        <li data-icon="📄">
-                          This demo presents our IROS 2026 work,
-                          <strong>Structure-Aware Robust Fine-Tuning</strong>, for defending VLA
-                          robots against physical attention hijacking.
-                        </li>
-                        <li data-icon="🎯">
-                          We identify a mechanism-level vulnerability where printable adversarial
-                          patches divert policy-critical action-to-vision attention away from
-                          task-relevant regions.
-                        </li>
-                        <li data-icon="🧩">
-                          To stress-test this failure mode, AGSD jointly concentrates
-                          action-conditioned attention on the patch and disrupts vision-language
-                          semantic alignment under realistic transformations.
-                        </li>
-                        <li data-icon="🛡️">
-                          SARF fine-tunes only the visual encoder with feature anchoring,
-                          policy-critical attention correction, and language-guided geometric
-                          consistency, adding zero inference overhead at deployment.
-                        </li>
-                        <li data-icon="📊">
-                          On LIBERO under adaptive AGSD, SARF reduces OpenVLA failure rates from
-                          <strong>100.0%</strong> to <strong>17.0 / 14.2 / 26.5 / 56.8%</strong>
-                          on Spatial/Object/Goal/Long, averaging <strong>28.6%</strong> failure
-                          rate with a <strong>71.4-point</strong> absolute reduction.
-                        </li>
-                        <li data-icon="🤖">
-                          On the real PiPER platform, AGSD drops average success from
-                          <strong>72.0%</strong> clean performance to <strong>9.7%</strong>; SARF
-                          restores it to <strong>61.7%</strong>, with task success rates of
-                          <strong>74.0 / 63.0 / 58.0%</strong> for pick-and-place, open-drawer, and
-                          stack.
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <button
-                class="demo-carousel__button demo-carousel__button--next"
-                type="button"
-                aria-label="Next demo"
-                data-carousel-next
-              >
-                ›
-              </button>
-              <div class="demo-carousel__counter" aria-live="polite" data-carousel-counter>
-                1 / 5
-              </div>
-            </div>
-
-            <span class="anchor" id="contact"></span>
-            <h1><span class="heading-icon" aria-hidden="true">📬</span>Contact</h1>
-            <ul class="icon-list">
-              <li data-icon="✉️">Email: 2410815010@mails.szu.edu.cn</li>
-              <li data-icon="💻">GitHub: <a href="https://github.com/jjjjqqqz101">https://github.com/jjjjqqqz101</a></li>
-              <li data-icon="🏠">Homepage: <a href="https://jjjjqqqz101.github.io/">https://jjjjqqqz101.github.io/</a></li>
-            </ul>
-          </section>
         </div>
       </article>
-    </main>
+      <article class="entry" id="vlaguard">
+        <a class="figure" href="assets/vlaguard-fig1.png">
+          <img src="assets/web/vlaguard-fig1.webp" width="850" height="469" alt="VLAGuard evaluation and mitigation framework" data-alt="VLAGuard 评估与防御框架">
+          <svg class="icon"><use href="#expand"/></svg>
+        </a>
+        <div>
+          <div class="venue">AHSWN 2026</div>
+          <h3><a href="https://arxiv.org/abs/2608.01028">VLAGuard: A Framework for Evaluating and Mitigating Physical Attention Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks</a></h3>
+          <p class="authors">Dongfu Yin, <strong>Jinquan Zhang</strong></p>
+          <p data-zh="VLAGuard 评估物理贴片如何干扰机器人操作，并通过微调稳定时空注意力。在 2,000 次真机试验中，强干扰下的平均成功率从 23.0% 提升到 67.4%。">We tested how physical patches disrupt robot manipulation and trained the model to stabilize attention across frames. Across 2,000 real-world trials, average success under severe interference rose from 23.0% to 67.4%.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2608.01028"><svg class="icon"><use href="#file"/></svg>PDF</a>
+            <a href="https://www.oldcitypublishing.com/journals/ahswn-home/ahswn-issue-contents/ahswn-volume-63-number-3-4-2026/"><span data-zh="期刊目录">Journal</span><svg class="icon tiny"><use href="#out"/></svg></a>
+            <button data-cite="guard-cite"><svg class="icon"><use href="#quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="vla">
+      <h2 data-zh="VLA 专题">VLA study</h2>
+      <div class="study">
+        <div>
+          <div class="venue">SARF · PiPER</div>
+          <h3 data-zh="视觉干扰下，机械臂还能完成任务吗？">Can a robot finish the task when a patch draws its attention away?</h3>
+          <p data-zh="我们在 PiPER 上分别测试抓放、开抽屉和堆叠。每项任务在每种条件下进行 100 次真机试验。图中第一组是无贴片的参考值，其余三组使用相同的打印贴片。">We ran 100 trials per task and condition on PiPER. The first bar shows the original policy without a patch. The other three compare policies facing the same printed patch.</p>
+          <p data-zh="SARF 将平均成功率提高了 42 个百分点。分任务看，堆叠的提升最大，但它仍是成功率最低的任务。">SARF recovered 42 percentage points on average. Stacking improved the most, yet remained the hardest task.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2608.03231#page=7"><span data-zh="论文表 III">Table III</span><svg class="icon tiny"><use href="#out"/></svg></a>
+            <a href="#sarf-demo"><svg class="icon"><use href="#play"/></svg><span data-zh="观看演示">Watch demo</span></a>
+          </div>
+        </div>
+        <figure class="results">
+          <figcaption data-zh="真机任务成功率">Real-robot success rate</figcaption>
+          <div class="tasks" role="group" aria-label="Task" data-label="任务">
+            <button aria-pressed="true" data-zh="平均">Average</button>
+            <button aria-pressed="false" data-zh="抓放">Pick &amp; place</button>
+            <button aria-pressed="false" data-zh="开抽屉">Drawer</button>
+            <button aria-pressed="false" data-zh="堆叠">Stack</button>
+          </div>
+          <div class="bars" aria-live="polite" aria-atomic="true">
+            <div data-values="72 79 71 66"><span data-zh="无干扰">Clean</span><meter min="0" max="100" value="72"></meter><b>72%</b></div>
+            <div data-values="23 32 23 14"><span data-zh="贴片干扰">Patch</span><meter min="0" max="100" value="23"></meter><b>23%</b></div>
+            <div data-values="40.7 51 42 29"><span>+ AF</span><meter min="0" max="100" value="40.7"></meter><b>40.7%</b></div>
+            <div data-values="65 74 63 58"><span>+ SARF</span><meter min="0" max="100" value="65"></meter><b>65%</b></div>
+          </div>
+        </figure>
+      </div>
+      <details class="note">
+        <summary data-zh="仿真对照 · LIBERO 四个任务集的失败率">Simulation results · Failure rates on four LIBERO suites</summary>
+        <p data-zh="在自适应 AGSD 干扰下，原始 OpenVLA 在四个任务集上的失败率均为 100%。使用 SARF 后，Spatial、Object、Goal 和 Long 的失败率依次为 17.0%、14.2%、26.5% 和 56.8%，平均为 28.6%。">Under adaptive AGSD, the original OpenVLA failed on every trial. With SARF, failure rates were 17.0% on Spatial, 14.2% on Object, 26.5% on Goal and 56.8% on Long, averaging 28.6%.</p>
+      </details>
+    </section>
 
-    <footer class="site-footer">
-      <span>© <span id="year"></span> Zhang Jinquan(张锦权)</span>
-    </footer>
+    <section id="experiences">
+      <h2 data-zh="真机演示">Robot demos</h2>
+      <div class="demos">
+        <article id="fingereye">
+          <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title" src="assets/io-demo1.mp4"></video>
+          <div class="venue">FingerEye · Roboscience</div>
+          <h3 id="fingereye-title"><a href="#fingereye" data-zh="让机器人从成功抓取中学习">Learning from successful grasps</a></h3>
+          <p data-zh="我们用人工和 Qwen 评分筛选出数千条真机样本，将成功执行的轨迹与人工遥操作数据混合训练。相比只用遥操作数据，真机成功率提升近 30%。">We combined teleoperation data with successful robot rollouts, using human and Qwen ratings to select thousands of examples. The mixed dataset improved real-robot success by nearly 30% over teleoperation alone.</p>
+        </article>
+        <article id="envelope">
+          <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title" src="assets/io-demo5.mp4"></video>
+          <div class="venue">FingerEye · Roboscience</div>
+          <h3 id="envelope-title"><a href="#envelope" data-zh="抓稳并拆开柔软的信封">Opening a flexible envelope</a></h3>
+          <p data-zh="信封会随手指运动发生形变。机器人结合近距离视觉和指尖接触控制，一边固定信封，一边拆开封口。">An envelope bends as the fingers move. The robot uses close-range vision and fingertip contact to hold the envelope steady while opening it.</p>
+        </article>
+        <article id="piper">
+          <video controls playsinline preload="none" poster="assets/web/io-demo2-poster.webp" aria-labelledby="piper-title" src="assets/io-demo2.mp4"></video>
+          <div class="venue">π0.5 · PiPER</div>
+          <h3 id="piper-title"><a href="#piper" data-zh="用同一个策略完成三项任务">Three tasks, one policy</a></h3>
+          <p data-zh="PiPER 在三项任务中使用同一个经 LoRA 微调的 π0.5 模型。我们同时平滑模型预测动作和机械臂的实际运动。">A single LoRA fine-tuned π0.5 checkpoint controls PiPER across three tasks. We smooth both the predicted actions and the arm motion for steadier execution.</p>
+        </article>
+        <article id="qwen">
+          <video controls playsinline preload="none" poster="assets/web/io-demo3-poster.webp" aria-labelledby="qwen-title" src="assets/io-demo3.mp4"></video>
+          <div class="venue">Qwen · ALOHA</div>
+          <h3 id="qwen-title"><a href="#qwen" data-zh="换了背景，还能认出目标吗？">Picking objects against new backgrounds</a></h3>
+          <p data-zh="我们将 Qwen 与流匹配动作头结合，在 LIBERO 四个任务集上的成功率都超过 90%，Spatial 达到 97.6%。随后在 ALOHA 上改变物体颜色、干扰物和背景，与原版 π0.5 对比。">We paired a Qwen backbone with a flow-matching action head. Success exceeded 90% on all four LIBERO suites and reached 97.6% on Spatial. On ALOHA we tested new colors, distractors and backgrounds against the original π0.5 model.</p>
+        </article>
+        <article id="sarf-demo">
+          <video controls playsinline preload="none" poster="assets/web/io-demo4-poster.webp" aria-labelledby="sarf-demo-title" src="assets/io-demo4.mp4"></video>
+          <div class="venue">SARF · IROS 2026</div>
+          <h3 id="sarf-demo-title"><a href="#sarf-demo" data-zh="在 PiPER 上测试视觉鲁棒性">Testing robustness on PiPER</a></h3>
+          <p data-zh="贴片会把策略的注意力从目标上引开。视频介绍 SARF 的方法，并展示抓放、开抽屉和堆叠三项真机测试。">A printed patch can divert a policy’s attention from the target. This demonstration covers the method and real-robot tests for picking, opening a drawer and stacking.</p>
+          <a class="more" href="#vla" data-zh="比较实验结果 →">Compare results →</a>
+        </article>
+      </div>
+    </section>
 
-    <script src="script.js?v=20260703-envelope-demo"></script>
-  </body>
+    <section id="selected-projects">
+      <h2 data-zh="开源项目">Open-source projects</h2>
+      <article class="entry" id="maskvla">
+        <a class="figure" href="https://github.com/jjjjqqqz101/MaskVLA" aria-label="MaskVLA · GitHub">
+          <img src="assets/mask.svg" width="540" height="300" alt="Isolating one target object in a tabletop scene" data-alt="用掩码在桌面场景中标出单个目标物体">
+        </a>
+        <div>
+          <div class="venue">ManiSkill · RoboCasa</div>
+          <h3><a href="https://github.com/jjjjqqqz101/MaskVLA">MaskVLA</a></h3>
+          <p data-zh="在同一个场景里只改变目标掩码，机器人会换一个抓取对象吗？MaskVLA 为策略增加一路只显示目标的视图。在 ManiSkill 中可以重放场景，在 RoboCasa 中可以检查 ACT 和 π0.5 能否把指定物品放进托盘并松手。">If only the target mask changes, will the robot pick a different object? MaskVLA adds a target-only view to the policy. Replay scenes in ManiSkill or test whether ACT and π0.5 can place and release the requested object in a RoboCasa tray.</p>
+          <div class="links">
+            <a href="https://github.com/jjjjqqqz101/MaskVLA"><svg class="icon"><use href="#git"/></svg>GitHub</a>
+            <a href="https://github.com/jjjjqqqz101/MaskVLA/blob/main/docs/evaluation.md" data-zh="评估方法 ↗">Evaluation ↗</a>
+            <a href="https://github.com/jjjjqqqz101/MaskVLA/blob/main/docs/README.zh-CN.md">中文文档 ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="entry" id="aloha">
+        <a class="figure" href="assets/aloha.png">
+          <img src="assets/web/aloha.webp" width="840" height="473" alt="ALOHA teleoperation, training and inference" data-alt="ALOHA 遥操作、训练和推理流程">
+          <svg class="icon"><use href="#expand"/></svg>
+        </a>
+        <div>
+          <div class="venue">ALOHA · LeRobot</div>
+          <h3><a href="https://github.com/jjjjqqqz101/aloha-pi05-lerobot">Aloha Pi0.5 LeRobot</a></h3>
+          <p data-zh="用 AlohaMini 遥操作采集双臂示范，清洗 LeRobot 数据集，在 A100 上训练 π0.5。部署时由 Orin 负责实时读写和安全控制，RTX 4090 远程执行策略推理。">I collect bimanual demonstrations with AlohaMini, clean the LeRobot datasets and train π0.5 on an A100. During deployment, Orin handles real-time I/O and safety checks while a remote RTX 4090 runs the policy.</p>
+          <div class="links">
+            <a href="https://github.com/jjjjqqqz101/aloha-pi05-lerobot"><svg class="icon"><use href="#git"/></svg>GitHub</a>
+            <a href="https://github.com/jjjjqqqz101/aloha-pi05-lerobot/blob/main/docs/remote_inference_4090_orin.md" data-zh="部署文档 ↗">Deployment guide ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="achievements">
+      <h2 data-zh="发明专利">Invention patents</h2>
+      <p class="kicker" data-zh="已授权 · 3 项">Granted · 3</p>
+      <ol class="patents">
+        <li><a href="assets/patent-certificate-2.png"><span lang="zh-CN">基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</span><small>ZL 2026 1 0211734.7 ↗</small></a></li>
+        <li><a href="assets/patent-certificate-1.png"><span lang="zh-CN">一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</span><small>ZL 2026 1 0219615.6 ↗</small></a></li>
+        <li><a href="assets/patent-certificate-3.png"><span lang="zh-CN">一种基于视觉语言模型的机器人操作方法、系统及终端</span><small>ZL 2026 1 0200293.0 ↗</small></a></li>
+      </ol>
+      <p class="kicker" data-zh="审查中 · 3 项">Under review · 3</p>
+      <ol class="patents">
+        <li><div><span lang="zh-CN">一种约束驱动轨迹生成方法、系统、终端及存储介质</span><small data-zh="实质审查">Substantive examination</small></div></li>
+        <li><div><span lang="zh-CN">一种柔性压力传感器及其制备方法</span><small data-zh="实质审查">Substantive examination</small></div></li>
+        <li><div><span lang="zh-CN">一种基于未来潜在表征一致性约束的视觉语言动作模型鲁棒训练方法</span><small data-zh="初步审查">Preliminary examination</small></div></li>
+      </ol>
+    </section>
+    <section id="background">
+      <h2 data-zh="个人经历">Experience &amp; education</h2>
+      <dl class="history">
+        <dt data-zh="研究实习">Research internship</dt>
+        <dd><h3>Roboscience</h3><p data-zh="研究 VLA 和世界动作模型（WAM）的微调与后训练，参与商场和超市货架场景的真机评测。">Fine-tuning and post-training of VLA and world action models (WAMs), with robot evaluations in shopping malls and supermarket aisles.</p><a class="more" href="#fingereye" data-zh="查看 FingerEye 演示 →">Watch FingerEye →</a></dd>
+        <dt data-zh="研究团队">Research group</dt>
+        <dd><h3 data-zh="人工智能与数字经济广东省实验室（深圳）">Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen)</h3><p data-zh="田奇带领的世界模型课题组成员。">Member of the World Model Group led by Tian Qi.</p></dd>
+        <dt data-zh="教育经历">Education</dt>
+        <dd><h3 data-zh="深圳大学">Shenzhen University</h3><p data-zh="人工智能硕士研究生">Master’s student in Artificial Intelligence</p>
+          <h3 data-zh="江苏大学">Jiangsu University</h3><p data-zh="学士学位">Bachelor’s degree</p></dd>
+        <dt id="research-interests" data-zh="研究兴趣">Research interests</dt>
+        <dd><p data-zh="我关注机器人如何根据视觉和语言选择动作，以及世界动作模型（WAM）如何预测动作的后果。我的工作涵盖后训练、参数高效微调、仿真评测和真机闭环部署。">I study how robots choose actions from vision and language, and how world action models (WAMs) predict the consequences of those actions. My work spans post-training, parameter-efficient fine-tuning, simulation and closed-loop deployment on real robots.</p></dd>
+      </dl>
+    </section>
+    <section id="news">
+      <h2 data-zh="近期动态">News</h2>
+      <dl class="history">
+        <dt>2026.08</dt><dd><a href="#sarf" data-zh="SARF 和 VLAGuard 预印本已在 arXiv 公开。">SARF and VLAGuard are available on arXiv.</a></dd>
+        <dt>2026.06</dt><dd><a href="#sarf" data-zh="SARF 获 IROS 2026 接收。">SARF was accepted at IROS 2026.</a></dd>
+        <dt>2026.05</dt><dd><a href="#vlaguard" data-zh="VLAGuard 获 AHSWN 接收。">VLAGuard was accepted by AHSWN.</a></dd>
+        <dt>2026.05</dt><dd><a href="#achievements" data-zh="三项机器人控制与操作发明专利获得授权。">Three patents on robot control and manipulation were granted.</a></dd>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="mailto:2410815010@mails.szu.edu.cn" data-zh="欢迎联系我，交流机器人研究与工作机会 ↗">Open to robotics roles and research collaborations ↗</a>
+    <a href="#about-me" id="top-link" data-zh="返回顶部 ↑">Back to top ↑</a>
+  </footer>
+  <dialog id="citation" aria-labelledby="cite-heading">
+    <div><h3 id="cite-heading">BibTeX</h3><button class="close" aria-label="Close" data-label="关闭">×</button></div>
+    <pre tabindex="0"></pre>
+    <button class="copy"><svg class="icon"><use href="#copy"/></svg><span data-zh="复制引用">Copy citation</span></button>
+    <span role="status"></span>
+  </dialog>
+  <dialog id="viewer" aria-label="Research figure" data-label="研究插图">
+    <button class="close" aria-label="Close" data-label="关闭">×</button>
+    <img alt="">
+  </dialog>
+  <template id="sarf-cite">@misc{zhang2026sarf,
+  title = {Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking},
+  author = {Zhang, Jinquan and Yin, Dongfu and Yang, Run and Yan, Yufeng and Tian, Zhen and Yu, F. Richard},
+  year = {2026},
+  eprint = {2608.03231},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.03231}
+}</template>
+  <template id="guard-cite">@article{yin2026vlaguard,
+  title = {{VLAGuard}: A Framework for Evaluating and Mitigating Physical Attention Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks},
+  author = {Yin, Dongfu and Zhang, Jinquan},
+  journal = {Ad Hoc \&amp; Sensor Wireless Networks},
+  volume = {63},
+  number = {3-4},
+  pages = {183--213},
+  year = {2026},
+  url = {https://arxiv.org/abs/2608.01028}
+}</template>
+</body>
 </html>
