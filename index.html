@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://jjjjqqqz101.github.io/">
   <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261216d">
+  <link rel="stylesheet" href="styles.css?v=20261216e">
   <script src="script.js?v=20261216d" defer></script>
   <script type="application/ld+json">
     {
@@ -56,6 +56,7 @@
         <div class="contacts" id="contact">
           <a href="mailto:2410815010@mails.szu.edu.cn"><svg class="icon"><use href="#email"/></svg>2410815010@mails.szu.edu.cn</a>
           <a href="https://github.com/jjjjqqqz101"><svg class="icon"><use href="#git"/></svg>GitHub<svg class="icon tiny"><use href="#out"/></svg></a>
+          <a href="#parcel-flipping"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span data-zh="供包翻包裹演示">Parcel flipping demo</span></a>
         </div>
       </div>
       <div class="portrait">
@@ -287,16 +288,30 @@
         <h2 data-zh="真机演示">Robot demos</h2>
         <a href="#ego2multi-project" data-zh="Ego2Multi 双视角演示 →">Ego2Multi dual-view demos →</a>
       </div>
+      <article class="entry spotlight" id="parcel-flipping">
+        <video controls playsinline preload="none" width="960" height="544" poster="assets/web/parcel-flipping-poster.jpg" src="assets/parcel-flipping.mp4" aria-labelledby="parcel-title" aria-describedby="parcel-summary"></video>
+        <div class="project-info">
+          <div class="venue" data-zh="物流自动化 · 现场演示">Logistics automation · Field demo</div>
+          <h3 id="parcel-title" data-zh="供包翻包裹">Parcel feeding and flipping</h3>
+          <p id="parcel-summary" data-zh="传送带连续送来包裹，机器人配合供包节奏，逐件翻面。">The robot flips parcels one by one as they arrive on the conveyor.</p>
+          <dl class="metrics">
+            <div>
+              <dt data-zh="峰值节拍">Peak throughput</dt>
+              <dd>1,300–1,400 <span data-zh="件/小时">parcels/hour</span></dd>
+            </div>
+          </dl>
+        </div>
+      </article>
       <div class="demos">
         <article id="fingereye">
           <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title" src="assets/io-demo1.mp4"></video>
-          <div class="venue">FingerEye · Roboscience</div>
+          <div class="venue">FingerEye · Robosciense</div>
           <h3 id="fingereye-title"><a href="#fingereye" data-zh="让机器人从成功抓取中学习">Learning from successful grasps</a></h3>
           <p data-zh="我们用人工和 Qwen 评分筛选出数千条真机样本，将成功执行的轨迹与人工遥操作数据混合训练。相比只用遥操作数据，真机成功率提升近 30%。">We combined teleoperation data with successful robot rollouts, using human and Qwen ratings to select thousands of examples. The mixed dataset improved real-robot success by nearly 30% over teleoperation alone.</p>
         </article>
         <article id="envelope">
           <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title" src="assets/io-demo5.mp4"></video>
-          <div class="venue">FingerEye · Roboscience</div>
+          <div class="venue">FingerEye · Robosciense</div>
           <h3 id="envelope-title"><a href="#envelope" data-zh="抓稳并拆开柔软的信封">Opening a flexible envelope</a></h3>
           <p data-zh="信封会随手指运动发生形变。机器人结合近距离视觉和指尖接触控制，一边固定信封，一边拆开封口。">An envelope bends as the fingers move. The robot uses close-range vision and fingertip contact to hold the envelope steady while opening it.</p>
         </article>
@@ -406,8 +421,14 @@
     <section id="background">
       <h2 data-zh="个人经历">Experience &amp; education</h2>
       <dl class="history">
-        <dt data-zh="研究实习">Research internship</dt>
-        <dd><h3>Roboscience</h3><p data-zh="研究 VLA 和世界动作模型（WAM）的微调与后训练，参与商场和超市货架场景的真机评测。">Fine-tuning and post-training of VLA and world action models (WAMs), with robot evaluations in shopping malls and supermarket aisles.</p><a class="more" href="#fingereye" data-zh="查看 FingerEye 演示 →">Watch FingerEye →</a></dd>
+        <dt data-zh="实习经历">Internship</dt>
+        <dd><h3 data-zh="腾讯 · 具身智能算法实习生">Embodied AI Algorithm Intern at Tencent</h3></dd>
+        <dt data-zh="工作经历">Employment</dt>
+        <dd>
+          <h3 data-zh="前 Robosciense 具身智能全栈算法工程师">Former Full-Stack Embodied AI Algorithm Engineer at Robosciense</h3>
+          <p data-zh="研究 VLA 和世界动作模型（WAM）的微调与后训练，参与商场和超市货架场景的真机评测。">I worked on fine-tuning and post-training VLA and world action models (WAMs) and evaluated robots in shopping malls and supermarket aisles.</p>
+          <a class="more" href="#fingereye" data-zh="查看 FingerEye 演示 →">Watch FingerEye →</a>
+        </dd>
         <dt data-zh="研究团队">Research group</dt>
         <dd><h3 data-zh="人工智能与数字经济广东省实验室（深圳）">Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen)</h3><p data-zh="田奇带领的世界模型课题组成员。">Member of the World Model Group led by Tian Qi.</p></dd>
         <dt data-zh="教育经历">Education</dt>

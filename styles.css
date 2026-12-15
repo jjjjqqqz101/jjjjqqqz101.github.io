@@ -281,6 +281,9 @@ video { display: block; width: 100%; aspect-ratio: 16/9; background: #111; borde
 .demo-heading a { color: var(--accent); font-size: 12px; font-weight: 600; }
 .demo-heading a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .entry.spotlight { grid-template-columns: 54% 1fr; align-items: center; gap: 24px 4%; }
+#parcel-flipping { padding-bottom: 26px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+#parcel-flipping video { aspect-ratio: 960/544; height: auto; margin: 0; }
+#parcel-flipping .metrics dd span { color: var(--body); font: 500 13px/1.4 system-ui, sans-serif; letter-spacing: 0; white-space: nowrap; }
 .project-info h3,.clip-choices button { text-wrap: balance; }
 .rollouts { min-width: 0; background: var(--wash); border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
 #rollout { aspect-ratio: 8/3; margin: 0; border-radius: 0; }
