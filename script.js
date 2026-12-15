@@ -200,11 +200,12 @@ one(".copy").addEventListener("click", async () => {
 });
 
 const viewer = one("#viewer");
-all('.figure[href^="assets/"], .patents a').forEach(link => {
+all('.figure[href^="assets/"]').forEach(link => {
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const image = viewer.querySelector("img");
+    viewer.querySelector("a").href = link.href;
     image.src = link.href;
     image.alt = link.querySelector("img")?.alt || link.textContent;
     viewer.showModal();

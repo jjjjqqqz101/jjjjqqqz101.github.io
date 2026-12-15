@@ -239,6 +239,7 @@ section,article,dt { scroll-margin-top: calc(var(--bar) + 20px); }
 .figure .icon { position: absolute; right: 6px; bottom: 6px; background: var(--bg); color: var(--ink); border-radius: 5px; padding: 4px; width: 26px; height: 26px; }
 .venue { margin-bottom: 8px; display: flex; align-items: center; gap: 9px; }
 .venue:before { content: ""; width: 21px; height: 2px; background: currentColor; }
+.venue .brand { text-transform: none; }
 article p,.study p,.history p { margin-top: 7px; }
 .authors { font-size: 13px; color: var(--muted); }
 strong { color: var(--ink); }
@@ -299,12 +300,21 @@ video { display: block; width: 100%; aspect-ratio: 16/9; background: #111; borde
 .metrics dd { font: 600 20px/1.2 var(--mono); letter-spacing: -.04em; color: var(--accent); }
 .metrics div + div dd { color: var(--warm); }
 .kicker { margin-top: 28px; font-size: 13px; }
-.patents { list-style: none; padding: 0; margin-block: 10px 32px; }
+.patents,.certificates { list-style: none; padding: 0; margin-block: 10px 32px; }
+.certificates { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(16px,2vw,24px); }
+.certificates li { display: grid; align-content: start; gap: 13px; }
+.figure.certificate {
+  display: grid; place-items: center; padding: 15px;
+  background: radial-gradient(ellipse at top, color-mix(in srgb, var(--accent) 9%, var(--wash)), var(--wash) 80%);
+}
+.certificate img { width: auto; height: clamp(188px,19vw,240px); box-shadow: 0 4px 12px #0003; }
+.patent-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 3px 12px; margin-bottom: 6px; color: var(--accent); font-size: 12px; font-weight: 600; }
+.patent-meta small { font: 12px/1.45 var(--mono); color: var(--muted); }
+.certificates h3 { font: 550 13.5px/1.65 system-ui, sans-serif; text-wrap: pretty; }
 .patents li > * { display: grid; grid-template-columns: 1fr 125px 210px; align-items: baseline; gap: 7px 18px; border-top: 1px solid var(--line); padding-block: 15px; }
 .patents li > * > span:nth-child(2) { color: var(--muted); font-size: 13px; }
 .other-patents li > div { grid-template-columns: 1fr auto; }
 .patents small { font: 12px/1.45 var(--mono); color: var(--muted); text-align: right; }
-.patents a small { color: var(--accent); }
 .history { display: grid; grid-template-columns: 22% 1fr; }
 .history > * { padding-block: 20px; border-top: 1px solid var(--line); }
 .history > dt { display: flex; gap: 10px; align-items: baseline; }
@@ -319,9 +329,11 @@ dialog > div { display: flex; justify-content: space-between; align-items: cente
 .close { font-size: 30px; line-height: 1; width: 38px; height: 38px; border-radius: 50%; color: var(--ink); background: var(--bg); }
 pre { padding: 16px; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--wash); border-radius: 6px; font: 13px/1.55 var(--mono); }
 .copy { display: inline-flex; margin-right: 12px; }
-#viewer { max-width: 95vw; padding: 0; background: white; }
-#viewer img { display: block; max-width: 94vw; max-height: 87vh; object-fit: contain; }
-#viewer .close { position: absolute; top: 5px; right: 5px; box-shadow: 0 1px 5px #0003; }
+#viewer { max-width: 95vw; padding: 0; }
+#viewer img { display: block; max-width: 94vw; max-height: calc(90vh - 46px); object-fit: contain; background: white; margin: auto; }
+.viewer-tools { padding: 4px 8px 4px 16px; gap: 12px; }
+.viewer-tools a { display: inline-flex; align-items: center; min-height: 36px; gap: 5px; color: var(--accent); font-size: 13px; }
+.viewer-tools a:hover { text-decoration: underline; text-underline-offset: 4px; }
 body:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 1020px) {
   .hero { gap: 2%; padding-block: 36px; }
@@ -376,6 +388,11 @@ body:has(dialog[open]) { overflow: hidden; }
   h2,h2:lang(zh-CN) { font-size: 19px; margin-bottom: 16px; }
   h3 { font-size: 16px; }
   .figure { width: 100%; max-width: 440px; margin: auto; }
+  .certificates { grid-template-columns: 1fr; gap: 16px; }
+  .certificates li { grid-template-columns: min(32%,135px) 1fr; gap: 16px; align-items: center; }
+  .figure.certificate { padding: 6px; }
+  .certificate img { width: 100%; height: auto; }
+  .certificate .icon { width: 20px; height: 20px; padding: 3px; bottom: 2px; right: 2px; }
   .history { grid-template-columns: 1fr; }
   .history dt { padding-bottom: 4px; }
   .history dd { border: 0; padding-top: 4px; }

@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://jjjjqqqz101.github.io/">
   <meta property="og:image" content="https://jjjjqqqz101.github.io/assets/jqz.png">
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261216e">
-  <script src="script.js?v=20261216d" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261216f">
+  <script src="script.js?v=20261216f" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -305,13 +305,13 @@
       <div class="demos">
         <article id="fingereye">
           <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title" src="assets/io-demo1.mp4"></video>
-          <div class="venue">FingerEye · Robosciense</div>
+          <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="fingereye-title"><a href="#fingereye" data-zh="让机器人从成功抓取中学习">Learning from successful grasps</a></h3>
           <p data-zh="我们用人工和 Qwen 评分筛选出数千条真机样本，将成功执行的轨迹与人工遥操作数据混合训练。相比只用遥操作数据，真机成功率提升近 30%。">We combined teleoperation data with successful robot rollouts, using human and Qwen ratings to select thousands of examples. The mixed dataset improved real-robot success by nearly 30% over teleoperation alone.</p>
         </article>
         <article id="envelope">
           <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title" src="assets/io-demo5.mp4"></video>
-          <div class="venue">FingerEye · Robosciense</div>
+          <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="envelope-title"><a href="#envelope" data-zh="抓稳并拆开柔软的信封">Opening a flexible envelope</a></h3>
           <p data-zh="信封会随手指运动发生形变。机器人结合近距离视觉和指尖接触控制，一边固定信封，一边拆开封口。">An envelope bends as the fingers move. The robot uses close-range vision and fingertip contact to hold the envelope steady while opening it.</p>
         </article>
@@ -402,10 +402,37 @@
     <section id="achievements">
       <h2 data-zh="发明专利">Invention patents</h2>
       <p class="kicker" data-zh="已授权 · 3 项">Granted · 3</p>
-      <ol class="patents">
-        <li><a href="assets/patent-certificate-2.png"><span lang="zh-CN">基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</span><span data-zh="第二发明人">Second inventor</span><small>ZL202610211734.7 ↗</small></a></li>
-        <li><a href="assets/patent-certificate-1.png"><span lang="zh-CN">一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</span><span data-zh="第二发明人">Second inventor</span><small>ZL202610219615.6 ↗</small></a></li>
-        <li><a href="assets/patent-certificate-3.png"><span lang="zh-CN">一种基于视觉语言模型的机器人操作方法、系统及终端</span><span data-zh="第四发明人">Fourth inventor</span><small>ZL202610200293.0 ↗</small></a></li>
+      <ol class="certificates">
+        <li>
+          <a class="figure certificate" href="assets/patent-certificate-2.png">
+            <img src="assets/patent-certificate-2.png" width="1241" height="1754" loading="lazy" alt="Patent certificate ZL202610211734.7" data-alt="发明专利证书 ZL202610211734.7">
+            <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <div>
+            <div class="patent-meta"><span data-zh="第二发明人">Second inventor</span><small>ZL202610211734.7</small></div>
+            <h3 lang="zh-CN">基于语义嵌入和注意力双一致性的机器人控制方法、系统、终端及存储介质</h3>
+          </div>
+        </li>
+        <li>
+          <a class="figure certificate" href="assets/patent-certificate-1.png">
+            <img src="assets/patent-certificate-1.png" width="1241" height="1754" loading="lazy" alt="Patent certificate ZL202610219615.6" data-alt="发明专利证书 ZL202610219615.6">
+            <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <div>
+            <div class="patent-meta"><span data-zh="第二发明人">Second inventor</span><small>ZL202610219615.6</small></div>
+            <h3 lang="zh-CN">一种基于视觉语言动作模型的机器人控制方法、系统、终端及存储介质</h3>
+          </div>
+        </li>
+        <li>
+          <a class="figure certificate" href="assets/patent-certificate-3.png">
+            <img src="assets/patent-certificate-3.png" width="1241" height="1754" loading="lazy" alt="Patent certificate ZL202610200293.0" data-alt="发明专利证书 ZL202610200293.0">
+            <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <div>
+            <div class="patent-meta"><span data-zh="第四发明人">Fourth inventor</span><small>ZL202610200293.0</small></div>
+            <h3 lang="zh-CN">一种基于视觉语言模型的机器人操作方法、系统及终端</h3>
+          </div>
+        </li>
       </ol>
       <p class="kicker" data-zh="已受理 · 1 项">Application received · 1</p>
       <ol class="patents">
@@ -459,8 +486,11 @@
     <button class="copy"><svg class="icon"><use href="#copy"/></svg><span data-zh="复制引用">Copy citation</span></button>
     <span role="status"></span>
   </dialog>
-  <dialog id="viewer" aria-label="Research figure" data-label="研究插图">
-    <button class="close" aria-label="Close" data-label="关闭">×</button>
+  <dialog id="viewer" aria-label="Image preview" data-label="图片预览">
+    <div class="viewer-tools">
+      <a target="_blank" rel="noopener"><span data-zh="打开原图">Open original</span><svg class="icon tiny" aria-hidden="true"><use href="#out"/></svg></a>
+      <button class="close" aria-label="Close" data-label="关闭" autofocus>×</button>
+    </div>
     <img alt="">
   </dialog>
   <template id="ego-cite">@misc{sheng2026ego2multi,
