@@ -135,7 +135,7 @@ button { background: transparent; padding: 0; border: 0; cursor: pointer; font: 
 a:hover,button:hover,summary:hover { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 [tabindex="-1"]:focus { outline: none; }
-[hidden],.entry[hidden],html:not(.ready) :is(.preferences,.tasks,.clip-choices,[data-cite]) { display: none; }
+[hidden],.entry[hidden],html:not(.ready) :is(.preferences,.tasks,[data-cite]) { display: none; }
 .symbols { width: 0; height: 0; position: absolute; }
 .icon { width: 1.2em; height: 1.2em; flex: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; fill: none; }
 .tiny { width: .95em; height: .95em; }
@@ -282,18 +282,6 @@ meter::-moz-meter-bar { background: var(--fill); border-radius: 4px; }
 .note { border-block: 1px solid var(--line); margin-top: 32px; padding-block: 16px; }
 summary { color: var(--ink); cursor: pointer; font-weight: 550; }
 .note p { margin-top: 14px; }
-@media (min-width: 721px) {
-  .demos article:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    column-gap: 5%;
-    align-content: start;
-    grid-template-rows: auto auto auto 1fr;
-  }
-  .demos article:last-child:nth-child(odd) video { grid-row: 1 / 5; margin: 0; }
-  .demos .more { align-self: start; justify-self: start; }
-}
 video { display: block; width: 100%; aspect-ratio: 16/9; background: #111; border-radius: 9px; margin-bottom: 20px; }
 .demo-heading { display: flex; justify-content: space-between; align-items: center; gap: 7px 18px; flex-wrap: wrap; margin-bottom: 20px; }
 .demo-heading h2 { margin: 0; }
@@ -303,14 +291,22 @@ video { display: block; width: 100%; aspect-ratio: 16/9; background: #111; borde
 #parcel-flipping { padding-bottom: 26px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
 #parcel-flipping video { aspect-ratio: 960/544; height: auto; margin: 0; }
 #parcel-flipping .metrics dd span { color: var(--body); font: 500 13px/1.4 system-ui, sans-serif; letter-spacing: 0; white-space: nowrap; }
-.project-info h3,.clip-choices button { text-wrap: balance; }
+.project-info h3,.clip-choices a { text-wrap: balance; }
 .rollouts { min-width: 0; background: var(--wash); border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
-#rollout { aspect-ratio: 8/3; margin: 0; border-radius: 0; }
+.demos .rollouts { margin-bottom: 20px; }
+.rollouts video { object-fit: contain; margin: 0; border-radius: 0; }
+.rollouts .portrait-clip { aspect-ratio: 1; max-height: 70vh; }
+.dual-view video { aspect-ratio: 8/3; }
 .clip-info { display: flex; justify-content: space-between; color: var(--muted); padding: 11px 15px 6px; font: 11px/1.4 var(--mono); }
-.clip-choices { display: grid; grid-template-columns: repeat(3,1fr); }
-.clip-choices button { font-size: 12px; font-weight: 550; border-bottom: 2px solid transparent; padding: 8px 5px 10px; }
-.clip-choices button:focus-visible { outline-offset: -3px; }
-.clip-choices button[aria-pressed=true] { color: var(--accent); border-color: currentColor; }
+.clip-choices { display: flex; }
+.clip-choices a { display: flex; flex: 1; justify-content: center; align-items: center; gap: 7px; text-align: center; font-size: 12px; font-weight: 550; border-bottom: 2px solid transparent; padding: 8px 5px; min-height: 44px; line-height: 1.35; }
+.clip-choices time { font: 11px var(--mono); }
+.clip-choices a:focus-visible { outline-offset: -3px; }
+.clip-choices a[aria-current] { color: var(--accent); border-color: currentColor; }
+/* Match the 540 × 300 MaskVLA cover, including the task selector. */
+.project-player { box-sizing: content-box; width: calc(100% - 2px); max-width: 438px; margin-inline: auto; aspect-ratio: 540/300; display: flex; flex-direction: column; }
+.project-player .clip-choices { flex: 1; }
+.project-player .clip-choices a { font-size: 11px; min-height: 0; padding: 2px; }
 .metrics { display: flex; margin: 15px 0 6px; }
 .metrics div { display: flex; flex-direction: column-reverse; gap: 4px; }
 .metrics div + div { padding-left: 7%; margin-left: 7%; border-left: 1px solid var(--line); }

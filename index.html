@@ -14,8 +14,8 @@
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/ma-shan-zheng-name.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/eb-garamond-name.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261216g">
-  <script src="script.js?v=20261216g" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261216h">
+  <script src="script.js?v=20261216h" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -211,7 +211,7 @@
             <a href="https://logssim.github.io/Ego2Multi-website/"><span data-zh="项目主页">Project</span><svg class="icon tiny"><use href="#out"/></svg></a>
             <a href="https://arxiv.org/pdf/2612.09895"><svg class="icon"><use href="#file"/></svg>PDF</a>
             <a href="https://github.com/LogSSim/Ego2Multi"><svg class="icon"><use href="#git"/></svg><span data-zh="代码">Code</span></a>
-            <a href="#ego2multi-project"><svg class="icon"><use href="#play"/></svg><span data-zh="真机演示">Demos</span></a>
+            <a href="#ego2multi-demo"><svg class="icon"><use href="#play"/></svg><span data-zh="真机演示">Demos</span></a>
             <button data-cite="ego-cite"><svg class="icon"><use href="#quote"/></svg>BibTeX</button>
           </div>
         </div>
@@ -306,7 +306,7 @@
     <section id="experiences">
       <div class="demo-heading">
         <h2 data-zh="真机演示">Robot demos</h2>
-        <a href="#ego2multi-project" data-zh="Ego2Multi 双视角演示 →">Ego2Multi dual-view demos →</a>
+        <a href="#ego2multi-demo" data-zh="Ego2Multi 双视角演示 →">Ego2Multi dual-view demos →</a>
       </div>
       <article class="entry spotlight" id="parcel-flipping">
         <video controls playsinline preload="none" width="960" height="544" poster="assets/web/parcel-flipping-poster.jpg" src="assets/parcel-flipping.mp4" aria-labelledby="parcel-title" aria-describedby="parcel-summary"></video>
@@ -324,13 +324,25 @@
       </article>
       <div class="demos">
         <article id="fingereye">
-          <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title" src="assets/io-demo1.mp4"></video>
+          <div class="rollouts">
+            <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title coin-full" src="assets/io-demo1.mp4"></video>
+            <div class="clip-choices" role="group" aria-label="Coin balancing videos" data-label="立硬币演示">
+              <a id="coin-full" href="assets/io-demo1.mp4" data-poster="assets/web/io-demo1-poster.webp" aria-current="true"><span data-zh="立硬币全程">Coin balancing</span><time datetime="PT2M3S">2:03</time></a>
+              <a id="coin-short" href="assets/fingereye-coin.mp4" data-poster="assets/web/fingereye-coin.jpg" data-portrait><span data-zh="现场短片">Short demo</span><time datetime="PT12S">0:12</time></a>
+            </div>
+          </div>
           <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="fingereye-title"><a href="#fingereye" data-zh="让机器人从成功抓取中学习">Learning from successful grasps</a></h3>
-          <p data-zh="我们用人工和 Qwen 评分筛选出数千条真机样本，将成功执行的轨迹与人工遥操作数据混合训练。相比只用遥操作数据，真机成功率提升近 30%。">We combined teleoperation data with successful robot rollouts, using human and Qwen ratings to select thousands of examples. The mixed dataset improved real-robot success by nearly 30% over teleoperation alone.</p>
+          <p data-zh="我们用人工和Policy Rollout筛选出优质真机样本，将成功执行的轨迹与人工遥操作数据混合训练。真机成功率提升到100%。">We used human review and policy rollouts to select high-quality real-robot samples, then trained on successful trajectories alongside human teleoperation data. The real-robot success rate for coin balancing reached 100%.</p>
         </article>
         <article id="envelope">
-          <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title" src="assets/io-demo5.mp4"></video>
+          <div class="rollouts">
+            <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title envelope-full" src="assets/io-demo5.mp4"></video>
+            <div class="clip-choices" role="group" aria-label="Red envelope videos" data-label="拆红包演示">
+              <a id="envelope-full" href="assets/io-demo5.mp4" data-poster="assets/web/io-demo5-poster.webp" aria-current="true"><span data-zh="拆红包全程">Red envelope</span><time datetime="PT3M51S">3:51</time></a>
+              <a id="envelope-short" href="assets/fingereye-envelope.mp4" data-poster="assets/web/fingereye-envelope.jpg"><span data-zh="现场短片">Short demo</span><time datetime="PT19S">0:19</time></a>
+            </div>
+          </div>
           <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="envelope-title"><a href="#envelope" data-zh="抓稳并拆开柔软的信封">Opening a flexible envelope</a></h3>
           <p data-zh="信封会随手指运动发生形变。机器人结合近距离视觉和指尖接触控制，一边固定信封，一边拆开封口。">An envelope bends as the fingers move. The robot uses close-range vision and fingertip contact to hold the envelope steady while opening it.</p>
@@ -354,26 +366,40 @@
           <p data-zh="贴片会把策略的注意力从目标上引开。视频介绍 SARF 的方法，并展示抓放、开抽屉和堆叠三项真机测试。">A printed patch can divert a policy’s attention from the target. This demonstration covers the method and real-robot tests for picking, opening a drawer and stacking.</p>
           <a class="more" href="#vla" data-zh="比较实验结果 →">Compare results →</a>
         </article>
+        <article id="ego2multi-demo">
+          <div class="rollouts dual-view">
+            <video controls playsinline muted preload="none" poster="assets/ego2multi/arx-r5-paired-1.jpg" src="assets/ego2multi/arx-r5-paired-1.mp4" aria-labelledby="ego-demo-title demo-task-1"></video>
+            <div class="clip-info">
+              <span data-zh="ARX R5 · 斜视与俯视">ARX R5 · Oblique and overhead</span>
+              <span>4×</span>
+            </div>
+            <div class="clip-choices" role="group" aria-label="Choose an Ego2Multi demo" data-label="选择 Ego2Multi 演示">
+              <a id="demo-task-1" href="assets/ego2multi/arx-r5-paired-1.mp4" data-poster="assets/ego2multi/arx-r5-paired-1.jpg" aria-current="true" data-zh="柠檬入环">Lemon into ring</a>
+              <a id="demo-task-2" href="assets/ego2multi/arx-r5-paired-2.mp4" data-poster="assets/ego2multi/arx-r5-paired-2.jpg" data-zh="红色积木入碗">Red block into bowl</a>
+              <a id="demo-task-3" href="assets/ego2multi/arx-r5-paired-3.mp4" data-poster="assets/ego2multi/arx-r5-paired-3.jpg" data-zh="堆叠积木">Stack blocks</a>
+            </div>
+          </div>
+          <div class="venue">Ego2Multi · ARX R5</div>
+          <h3 id="ego-demo-title"><a href="#ego2multi-demo" data-zh="从两个视角观察机器人操作">Robot manipulation from two views</a></h3>
+          <p data-zh="同一次操作的斜视和俯视画面同步播放。切换任务，观察机械臂遮挡物体时，另一个视角能提供哪些信息。">The oblique and overhead views show the same trial in sync. Switch tasks to see what the second camera captures when the arm blocks the first.</p>
+          <a class="more" href="#ego2multi-project" data-zh="了解 Ego2Multi 项目 →">Explore Ego2Multi →</a>
+        </article>
       </div>
     </section>
 
     <section id="selected-projects">
       <h2 data-zh="研究项目">Research projects</h2>
-      <article class="entry spotlight" id="ego2multi-project">
-        <div class="rollouts">
-          <video id="rollout" controls playsinline muted preload="none" poster="assets/ego2multi/arx-r5-paired-1.jpg" src="assets/ego2multi/arx-r5-paired-1.mp4" aria-labelledby="task-1"></video>
-          <div class="clip-info">
-            <span data-zh="ARX R5 · 斜视与俯视">ARX R5 · Oblique and overhead</span>
-            <span>4×</span>
-          </div>
+      <article class="entry" id="ego2multi-project">
+        <div class="rollouts dual-view project-player">
+          <video id="rollout" controls playsinline muted preload="none" poster="assets/ego2multi/arx-r5-paired-1.jpg" src="assets/ego2multi/arx-r5-paired-1.mp4" aria-labelledby="ego-project-name task-1"></video>
           <div class="clip-choices" role="group" aria-label="Choose a task" data-label="选择任务">
-            <button id="task-1" data-clip="1" aria-pressed="true" data-zh="柠檬入环">Lemon into ring</button>
-            <button id="task-2" data-clip="2" aria-pressed="false" data-zh="红色积木入碗">Red block into bowl</button>
-            <button id="task-3" data-clip="3" aria-pressed="false" data-zh="堆叠积木">Stack blocks</button>
+            <a id="task-1" href="assets/ego2multi/arx-r5-paired-1.mp4" data-poster="assets/ego2multi/arx-r5-paired-1.jpg" aria-current="true" data-zh="柠檬入环">Lemon</a>
+            <a id="task-2" href="assets/ego2multi/arx-r5-paired-2.mp4" data-poster="assets/ego2multi/arx-r5-paired-2.jpg" data-zh="积木入碗">Block in bowl</a>
+            <a id="task-3" href="assets/ego2multi/arx-r5-paired-3.mp4" data-poster="assets/ego2multi/arx-r5-paired-3.jpg" data-zh="堆叠积木">Stack</a>
           </div>
         </div>
         <div class="project-info">
-          <div class="venue">Ego2Multi</div>
+          <div class="venue" id="ego-project-name">Ego2Multi · ARX R5 · 4×</div>
           <h3><span data-zh="只看人的第一视角，">How can a robot learn </span><span data-zh="机器人如何学会多视角操作？">from a single head camera?</span></h3>
           <p data-zh="机械臂挡住正面相机时，侧面相机仍能看清物体。我们为每个任务采集 50 次人类示范，用仿真补出侧面视角，让机器人在执行时能利用两个视角。">A side camera can still see the object when the arm blocks the front camera. We paired 50 human demonstrations per task with simulated side views so the robot can use both views during execution.</p>
           <dl class="metrics">
@@ -382,6 +408,7 @@
           </dl>
           <small data-zh="真机结果汇总自 xArm 和 ARX R5。">Results across xArm and ARX R5.</small>
           <div class="links">
+            <a href="#ego2multi-demo"><svg class="icon"><use href="#play"/></svg><span data-zh="双视角演示">Dual-view demos</span></a>
             <a href="https://logssim.github.io/Ego2Multi-website/"><span data-zh="项目主页">Project page</span><svg class="icon tiny"><use href="#out"/></svg></a>
             <a href="#ego2multi"><svg class="icon"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
             <a href="https://github.com/LogSSim/Ego2Multi"><svg class="icon"><use href="#git"/></svg>GitHub</a>

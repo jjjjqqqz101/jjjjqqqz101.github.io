@@ -163,19 +163,26 @@ videos.forEach(video => video.addEventListener("play", () => {
   videos.forEach(other => { if (other !== video) other.pause(); });
 }));
 
-const rollout = one("#rollout");
-const clips = all("[data-clip]");
-clips.forEach(button => button.addEventListener("click", () => {
-  if (button.ariaPressed !== "true") {
-    clips.forEach(item => item.ariaPressed = String(item === button));
-    const source = "assets/ego2multi/arx-r5-paired-" + button.dataset.clip;
-    rollout.setAttribute("aria-labelledby", button.id);
-    rollout.poster = source + ".jpg";
-    rollout.src = source + ".mp4";
-  }
-  // Native controls remain available if the browser requires another tap.
-  rollout.play().catch(() => {});
-}));
+// Each player owns its selection. The links also work without JavaScript.
+all(".rollouts").forEach(group => {
+  const player = group.querySelector("video");
+  const clips = group.querySelectorAll(".clip-choices a");
+  const title = player.getAttribute("aria-labelledby").split(" ")[0];
+  clips.forEach(clip => clip.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (player.src !== clip.href) {
+      clips.forEach(item => item.removeAttribute("aria-current"));
+      clip.setAttribute("aria-current", "true");
+      player.setAttribute("aria-labelledby", title + " " + clip.id);
+      player.classList.toggle("portrait-clip", clip.hasAttribute("data-portrait"));
+      player.poster = clip.dataset.poster;
+      player.src = clip.href;
+    }
+    // Native controls remain available if the browser requires another tap.
+    player.play().catch(() => {});
+  }));
+});
 
 const citation = one("#citation");
 const statusText = citation.querySelector("[role=status]");
