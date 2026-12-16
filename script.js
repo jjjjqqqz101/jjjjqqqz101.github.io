@@ -175,7 +175,6 @@ all(".rollouts").forEach(group => {
       clips.forEach(item => item.removeAttribute("aria-current"));
       clip.setAttribute("aria-current", "true");
       player.setAttribute("aria-labelledby", title + " " + clip.id);
-      player.classList.toggle("portrait-clip", clip.hasAttribute("data-portrait"));
       player.poster = clip.dataset.poster;
       player.src = clip.href;
     }

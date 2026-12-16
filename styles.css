@@ -292,15 +292,18 @@ video { display: block; width: 100%; aspect-ratio: 16/9; background: #111; borde
 #parcel-flipping video { aspect-ratio: 960/544; height: auto; margin: 0; }
 #parcel-flipping .metrics dd span { color: var(--body); font: 500 13px/1.4 system-ui, sans-serif; letter-spacing: 0; white-space: nowrap; }
 .project-info h3,.clip-choices a { text-wrap: balance; }
-.rollouts { min-width: 0; background: var(--wash); border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
-.demos .rollouts { margin-bottom: 20px; }
-.rollouts video { object-fit: contain; margin: 0; border-radius: 0; }
-.rollouts .portrait-clip { aspect-ratio: 1; max-height: 70vh; }
+.rollouts,.video-pair figure { min-width: 0; background: var(--wash); border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
+.demos .rollouts,.video-pair { margin-bottom: 20px; }
+.rollouts video,.video-pair video { object-fit: contain; margin: 0; border-radius: 0; }
+.paired-demo { grid-column: 1 / -1; min-width: 0; }
+.video-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 5%; }
+.video-pair figcaption { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 10px 14px; font-size: 12px; font-weight: 550; }
+.video-pair figure:first-child figcaption { color: var(--accent); }
+.video-pair time { font: 11px var(--mono); }
 .dual-view video { aspect-ratio: 8/3; }
 .clip-info { display: flex; justify-content: space-between; color: var(--muted); padding: 11px 15px 6px; font: 11px/1.4 var(--mono); }
 .clip-choices { display: flex; }
 .clip-choices a { display: flex; flex: 1; justify-content: center; align-items: center; gap: 7px; text-align: center; font-size: 12px; font-weight: 550; border-bottom: 2px solid transparent; padding: 8px 5px; min-height: 44px; line-height: 1.35; }
-.clip-choices time { font: 11px var(--mono); }
 .clip-choices a:focus-visible { outline-offset: -3px; }
 .clip-choices a[aria-current] { color: var(--accent); border-color: currentColor; }
 /* Match the 540 × 300 MaskVLA cover, including the task selector. */
@@ -396,6 +399,9 @@ body:has(dialog[open]) { overflow: hidden; }
   .themes button { width: clamp(24px, 7vw, 31px); height: 34px; }
   .entry,.demos { grid-template-columns: 1fr; gap: 18px; }
   .demos { row-gap: 36px; }
+  .video-pair { column-gap: 10px; margin-bottom: 14px; }
+  .video-pair figcaption { padding: 8px; font-size: 11px; line-height: 1.4; text-wrap: balance; }
+  .video-pair time { font-size: 10px; }
   .demo-heading h2 { margin-bottom: 0; }
   section { padding-block: 22px 30px; }
   h2,h2:lang(zh-CN) { font-size: 19px; margin-bottom: 16px; }

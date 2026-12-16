@@ -14,8 +14,8 @@
   <link rel="icon" href="assets/arm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/ma-shan-zheng-name.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/eb-garamond-name.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261216h">
-  <script src="script.js?v=20261216h" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261216i">
+  <script src="script.js?v=20261216i" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -323,25 +323,31 @@
         </div>
       </article>
       <div class="demos">
-        <article id="fingereye">
-          <div class="rollouts">
-            <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="fingereye-title coin-full" src="assets/io-demo1.mp4"></video>
-            <div class="clip-choices" role="group" aria-label="Coin balancing videos" data-label="立硬币演示">
-              <a id="coin-full" href="assets/io-demo1.mp4" data-poster="assets/web/io-demo1-poster.webp" aria-current="true"><span data-zh="立硬币全程">Coin balancing</span><time datetime="PT2M3S">2:03</time></a>
-              <a id="coin-short" href="assets/fingereye-coin.mp4" data-poster="assets/web/fingereye-coin.jpg" data-portrait><span data-zh="现场短片">Short demo</span><time datetime="PT12S">0:12</time></a>
-            </div>
+        <article class="paired-demo" id="fingereye">
+          <div class="video-pair">
+            <figure id="coin-short">
+              <video controls playsinline preload="none" poster="assets/web/fingereye-coin.jpg" aria-labelledby="coin-short-label" src="assets/fingereye-coin.mp4"></video>
+              <figcaption id="coin-short-label"><span data-zh="立硬币 · 现场短片">Coin balancing · Short demo</span><time datetime="PT12S">0:12</time></figcaption>
+            </figure>
+            <figure id="coin-full">
+              <video controls playsinline preload="none" poster="assets/web/io-demo1-poster.webp" aria-labelledby="coin-full-label" src="assets/io-demo1.mp4"></video>
+              <figcaption id="coin-full-label"><span data-zh="立硬币 · 完整演示">Coin balancing · Full demo</span><time datetime="PT2M3S">2:03</time></figcaption>
+            </figure>
           </div>
           <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="fingereye-title"><a href="#fingereye" data-zh="让机器人从成功抓取中学习">Learning from successful grasps</a></h3>
           <p data-zh="我们用人工和Policy Rollout筛选出优质真机样本，将成功执行的轨迹与人工遥操作数据混合训练。真机成功率提升到100%。">We used human review and policy rollouts to select high-quality real-robot samples, then trained on successful trajectories alongside human teleoperation data. The real-robot success rate for coin balancing reached 100%.</p>
         </article>
-        <article id="envelope">
-          <div class="rollouts">
-            <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-title envelope-full" src="assets/io-demo5.mp4"></video>
-            <div class="clip-choices" role="group" aria-label="Red envelope videos" data-label="拆红包演示">
-              <a id="envelope-full" href="assets/io-demo5.mp4" data-poster="assets/web/io-demo5-poster.webp" aria-current="true"><span data-zh="拆红包全程">Red envelope</span><time datetime="PT3M51S">3:51</time></a>
-              <a id="envelope-short" href="assets/fingereye-envelope.mp4" data-poster="assets/web/fingereye-envelope.jpg"><span data-zh="现场短片">Short demo</span><time datetime="PT19S">0:19</time></a>
-            </div>
+        <article class="paired-demo" id="envelope">
+          <div class="video-pair">
+            <figure id="envelope-short">
+              <video controls playsinline preload="none" poster="assets/web/fingereye-envelope.jpg" aria-labelledby="envelope-short-label" src="assets/fingereye-envelope.mp4"></video>
+              <figcaption id="envelope-short-label"><span data-zh="拆红包 · 现场短片">Red envelope · Short demo</span><time datetime="PT19S">0:19</time></figcaption>
+            </figure>
+            <figure id="envelope-full">
+              <video controls playsinline preload="none" poster="assets/web/io-demo5-poster.webp" aria-labelledby="envelope-full-label" src="assets/io-demo5.mp4"></video>
+              <figcaption id="envelope-full-label"><span data-zh="拆红包 · 完整演示">Red envelope · Full demo</span><time datetime="PT3M51S">3:51</time></figcaption>
+            </figure>
           </div>
           <div class="venue"><span class="brand">FingerEye · Robosciense</span></div>
           <h3 id="envelope-title"><a href="#envelope" data-zh="抓稳并拆开柔软的信封">Opening a flexible envelope</a></h3>
