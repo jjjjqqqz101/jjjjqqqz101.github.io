@@ -4,6 +4,7 @@ const all = selector => [...document.querySelectorAll(selector)];
 const panels = all("main > section");
 const nav = one("nav");
 const bar = one(".bar");
+const themeButtons = all(".themes button");
 
 function preference(key, value) {
   try {
@@ -16,7 +17,7 @@ function preference(key, value) {
 
 function setTheme(theme) {
   root.dataset.theme = theme;
-  all(".themes button").forEach(button => {
+  themeButtons.forEach(button => {
     button.ariaPressed = String(button.dataset.theme === theme);
   });
 }
@@ -68,7 +69,7 @@ function setLanguage(lang) {
   document.title = zh ? "张锦权 · Jinquan Zhang | 机器人学习" : "Jinquan Zhang · 张锦权 | Robot Learning";
   translations.forEach(update => update(zh));
   all("[data-lang]").forEach(button => button.ariaPressed = String(button.dataset.lang === lang));
-  all(".themes button").forEach(button => button.title = button.getAttribute("aria-label"));
+  themeButtons.forEach(button => button.title = button.getAttribute("aria-label"));
   setMotion(root.classList.contains("motion"));
   revealActiveLink();
 }
@@ -142,7 +143,7 @@ all("[data-lang]").forEach(button => button.addEventListener("click", () => {
   setLanguage(button.dataset.lang);
   preference("language", button.dataset.lang);
 }));
-all(".themes button").forEach(button => button.addEventListener("click", () => {
+themeButtons.forEach(button => button.addEventListener("click", () => {
   setTheme(button.dataset.theme);
   preference("theme-v2", button.dataset.theme);
 }));
@@ -219,7 +220,7 @@ all("dialog").forEach(dialog => {
 });
 
 const savedTheme = preference("theme-v2");
-setTheme(all(".themes button").some(button => button.dataset.theme === savedTheme) ? savedTheme : "ink");
+setTheme(themeButtons.some(button => button.dataset.theme === savedTheme) ? savedTheme : themeButtons[0].dataset.theme);
 setMotion(!reducedMotion.matches && preference("motion") !== "false");
 setLanguage(preference("language") || (navigator.language.startsWith("zh") ? "zh" : "en"));
 root.classList.add("ready");

@@ -1,6 +1,6 @@
 # Jinquan Zhang · 张锦权
 
-[Academic homepage](https://jjjjqqqz101.github.io/) for research on robot learning and real-world manipulation. The site uses static HTML, CSS and JavaScript with no build step, third-party fonts or analytics.
+[Academic homepage](https://jjjjqqqz101.github.io/) for research on robot learning and real-world manipulation. The site uses static HTML, CSS and JavaScript with no build step, third-party requests or analytics.
 
 ## Preview
 
@@ -23,7 +23,8 @@ Open [the local preview](http://127.0.0.1:8000/). On GitHub Pages, the site is s
 - Demo videos use native playback with `preload="none"`. The WebP previews in `assets/web/` are derived from the original PNGs. Keep full-size paper figures and certificate links available.
 - The [Ego2Multi demos](https://jjjjqqqz101.github.io/#ego2multi-project) share one player. Each task's `data-clip` selects the matching numbered MP4 and JPEG in `assets/ego2multi/`. The footage is already at 4× speed.
 - The portrait links jump to research sections. The motion control pauses the orbit animation and page transitions. On the first visit the site respects the system's reduced-motion preference.
-- `script.js` manages panel selection, language, theme, citations, figure previews and video playback. `styles.css` defines eight palettes and the responsive layout. The first visit uses the Midnight palette and browser language, then the local language and theme preferences take priority.
+- The bilingual heading uses locally hosted WOFF2 subsets of [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) and [EB Garamond Medium Italic](https://fonts.google.com/specimen/EB+Garamond). Only the characters in the name are included. Both font licenses are in `assets/fonts/`.
+- `script.js` manages panel selection, language, theme, citations, figure previews and video playback. `styles.css` defines eight palettes and the responsive layout. The first theme button (Graphite) sets the default. Saved theme and language choices take priority.
 - Before deploying, check both languages, mobile widths, direct fragment links, video playback, citation copy and the files in the staged diff. Stage only public site files. Update the stylesheet and script version query strings when those files change.
 
 ## References

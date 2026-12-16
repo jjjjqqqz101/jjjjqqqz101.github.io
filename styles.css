@@ -1,9 +1,22 @@
+/* The two local fonts contain only the characters in the name. */
+@font-face {
+  font-family: "Ma Shan Zheng";
+  src: url("assets/fonts/ma-shan-zheng-name.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("assets/fonts/eb-garamond-name.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
 :root {
   --serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --bar: 51px;
 }
-:root, :root[data-theme="ink"] {
+:root[data-theme="ink"] {
   color-scheme: dark;
   --bg: #121e29;
   --ink: #f2f5f8;
@@ -39,7 +52,7 @@
   --orbit: #9282c2;
   --warm: #f4b78b;
 }
-:root[data-theme="graphite"] {
+:root, :root[data-theme="graphite"] {
   color-scheme: dark;
   --bg: #1b1b1e;
   --ink: #f8f7f2;
@@ -104,10 +117,15 @@ body { margin: 0; background: var(--bg); color: var(--body); font: 13.5px/1.65 -
 .wrap { width: min(1080px, 90%); margin-inline: auto; }
 h1,h2,h3,p,figure,dl,dd { margin: 0; }
 h1,h2,h3 { color: var(--ink); font-family: var(--serif); text-wrap: pretty; }
-h1 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 20px; font-size: clamp(31px,3.5vw,44px); line-height: 1.12; letter-spacing: -.05em; font-weight: 500; }
-h1 span[lang] { font-size: .48em; letter-spacing: .08em; color: var(--accent); font-weight: 600; }
-:lang(zh-CN) h1 span[lang] { order: -1; font-size: .83em; color: var(--ink); }
-:lang(zh-CN) h1 span:first-child { font-size: .53em; letter-spacing: -.025em; color: var(--accent); }
+h1 { display: flex; align-items: center; gap: .34em; font-size: clamp(32px,3.45vw,41px); line-height: 1.16; font-weight: 400; }
+h1 span { white-space: nowrap; color: var(--accent); font-size: .69em; }
+h1 [lang="zh-CN"] { font-family: "Ma Shan Zheng", "Kaiti SC", KaiTi, var(--serif); letter-spacing: .05em; }
+h1 [lang="en"] { font-family: "EB Garamond", Georgia, serif; font-style: italic; font-weight: 500; }
+h1:lang(en) [lang="en"],h1:lang(zh-CN) [lang="zh-CN"] { order: -1; font-size: 1em; color: var(--ink); }
+h1::before {
+  content: ""; width: .24em; height: .24em; flex: none; background: var(--accent);
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
 h2 { font-size: clamp(20px,1.95vw,23px); font-weight: 500; line-height: 1.25; letter-spacing: -.034em; margin-bottom: 22px; }
 h2:lang(zh-CN) { font-weight: 650; letter-spacing: .03em; font-size: 21px; }
 h3 { font-size: clamp(16px,1.45vw,18px); font-weight: 600; line-height: 1.32; letter-spacing: -.022em; }
@@ -354,7 +372,6 @@ body:has(dialog[open]) { overflow: hidden; }
   nav { width: 100%; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   nav a { height: var(--bar); }
   .contacts,.links { font-size: 13px; gap: 2px 16px; }
-  h1 { gap: 4px 12px; }
 }
 @media (max-width: 850px) {
   .entry.spotlight { grid-template-columns: 1fr; gap: 19px; }
@@ -369,7 +386,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .horizon svg { top: -7%; mask-image: linear-gradient(0deg,transparent, #0008 24%, #0006 70%, transparent); }
   .intro { width: 100%; }
   .topic { display: none; }
-  h1 { justify-content: center; font-size: clamp(26px,7vw,33px); margin-top: 14px; }
+  h1 { justify-content: center; font-size: clamp(25px,7.6vw,34px); margin-top: 14px; }
   .role { font-size: 13px; text-align: center; line-height: 1.5; text-wrap: balance; }
   .bio,.bio:lang(zh-CN) { margin-top: 14px; line-height: 1.72; }
   .contacts { justify-content: center; margin-top: 10px; font-size: 13px; gap: 0 13px; }
