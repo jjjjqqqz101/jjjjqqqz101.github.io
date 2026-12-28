@@ -22,19 +22,6 @@ function setTheme(theme) {
   });
 }
 
-// Each curve interpolates between two profiles of the same wave.
-const horizon = one(".horizon svg");
-for (let i = 0; i <= 32; i++) {
-  const t = i / 32;
-  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-  path.setAttribute("d", `M-20 ${135 + t * 165}
-    C180 ${310 - t * 275} 450 ${320 + t * 90} 640 ${245 + t * 109}
-    S854 ${82 + t * 220} 1020 ${202 + t * 117}
-    S1300 ${256 - t * 295} 1460 ${103 + t * 137}`);
-  path.setAttribute("opacity", .25 + .5 * t);
-  horizon.append(path);
-}
-
 const motion = one("#motion");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 function setMotion(enabled) {
@@ -144,7 +131,10 @@ all("[data-lang]").forEach(button => button.addEventListener("click", () => {
   preference("language", button.dataset.lang);
 }));
 themeButtons.forEach(button => button.addEventListener("click", () => {
-  setTheme(button.dataset.theme);
+  if (button.dataset.theme === root.dataset.theme) return;
+  const apply = () => setTheme(button.dataset.theme);
+  if (window.switchPalette) window.switchPalette(button, apply);
+  else apply();
   preference("theme-v2", button.dataset.theme);
 }));
 

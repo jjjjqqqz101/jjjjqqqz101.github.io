@@ -142,25 +142,11 @@ a:hover,button:hover,summary:hover { color: var(--accent); }
 .skip { position: fixed; z-index: 10; left: 1rem; top: -100px; background: var(--bg); padding: 12px; }
 .skip:focus { top: 1rem; }
 #about-me { position: relative; isolation: isolate; }
-.horizon {
-  position: absolute; inset: 0; z-index: -1; overflow: hidden;
-  background: radial-gradient(ellipse 32% 77% at 74% 48%, color-mix(in srgb, var(--accent) 11%, transparent), transparent);
-}
-.horizon::before {
-  content: ""; position: absolute; inset: 0; opacity: .43;
-  background: radial-gradient(var(--orbit) .7px, transparent .9px) center / 17px 17px;
-  mask-image: radial-gradient(ellipse 45% 68% at 75% 47%, #000, transparent);
-}
-.horizon svg {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  stroke: var(--orbit); fill: none; stroke-width: .85;
-  mask-image: linear-gradient(100deg, #0007, #0001 15%, transparent 38%, #0006 66%, #000d);
-}
 .hero { display: grid; grid-template-columns: 1fr 38%; gap: 5%; align-items: center; padding-block: 31px 26px; }
 .topic,.venue,.kicker { color: var(--accent); font: 600 11px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .105em; }
 .topic { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; }
 .topic i { width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
-.topic .arm { width: 27px; height: 27px; background: var(--accent); mask: url("assets/arm.svg") center / contain no-repeat; }
+.topic .arm { width: 27px; height: 27px; flex: none; }
 .role { color: var(--ink); margin-top: 10px; font-size: 14px; font-weight: 500; }
 .bio { margin-top: 13px; line-height: 1.7; max-width: 74ch; font-size: 13.5px; text-wrap: pretty; }
 .bio:lang(zh-CN) { line-height: 1.8; }
@@ -182,12 +168,9 @@ a:hover,button:hover,summary:hover { color: var(--accent); }
 .orbits { width: 100%; position: absolute; color: var(--orbit); }
 .dial { transform-origin: 220px 166px; animation: spin 72s linear infinite; }
 .dial.large { animation-duration: 56s; animation-direction: reverse; color: var(--accent); }
-.tracer { stroke: var(--accent); stroke-linecap: round; stroke-width: 2.7; animation: trace 9s linear infinite; }
-.tracer.return { stroke: var(--warm); animation-duration: 13s; animation-direction: reverse; }
 .stars { color: var(--accent); }
 @keyframes spin { to { transform: rotate(360deg); } }
-@keyframes trace { to { stroke-dashoffset: -1047; } }
-:root:not(.motion) :is(.dial,.tracer) { animation-play-state: paused; }
+:root:not(.motion) .dial { animation-play-state: paused; }
 .portrait img {
   width: 51%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; position: relative;
   box-shadow: 0 0 0 5px var(--bg), 0 0 0 6px var(--orbit), 0 0 48px color-mix(in srgb, var(--accent) 22%, transparent);
@@ -245,15 +228,6 @@ section,article,dt { scroll-margin-top: calc(var(--bar) + 20px); }
 .figure[href^="https"] { cursor: pointer; padding: 0; }
 .figure img { display: block; width: 100%; height: auto; }
 .figure:hover { border-color: var(--accent); }
-@keyframes appear { from { opacity: .35; transform: translateY(5px); } }
-.motion main > section { animation: appear .23s ease-out; }
-.motion :is(.figure,.pin,nav a),.motion .themes button::after { transition: transform .2s, color .2s, border-color .2s; }
-@media (hover: hover) {
-  .motion :is(.figure,.pin):hover { transform: translateY(-2px); }
-  .motion .horizon svg { transition: transform .6s ease-out; }
-  .motion #about-me:has(:is(.p1,.p2):hover) .horizon svg { transform: translateY(-4%); }
-  .motion #about-me:has(:is(.p3,.p4):hover) .horizon svg { transform: translateY(4%); }
-}
 .figure .icon { position: absolute; right: 6px; bottom: 6px; background: var(--bg); color: var(--ink); border-radius: 5px; padding: 4px; width: 26px; height: 26px; }
 .venue { margin-bottom: 8px; display: flex; align-items: center; gap: 9px; }
 .venue:before { content: ""; width: 21px; height: 2px; background: currentColor; }
@@ -380,9 +354,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .wrap { width: 89%; }
   .hero { display: flex; flex-direction: column-reverse; padding-block: 49px 16px; }
   .portrait { width: min(257px,78vw); }
-  .horizon { height: 285px; background-size: 240% 100%; background-position: 91% center; }
-  .horizon::before { mask-image: radial-gradient(ellipse 68% 50%, #000, transparent); }
-  .horizon svg { top: -7%; mask-image: linear-gradient(0deg,transparent, #0008 24%, #0006 70%, transparent); }
   .intro { width: 100%; }
   .topic { display: none; }
   h1 { justify-content: center; font-size: clamp(25px,7.6vw,34px); margin-top: 14px; }
